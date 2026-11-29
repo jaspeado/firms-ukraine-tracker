@@ -1032,6 +1032,158 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          39.85522,
+          47.83326
+        ]
+      },
+      "properties": {
+        "frp": 8.92,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Krasnosulinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.85506,
+          47.83532
+        ]
+      },
+      "properties": {
+        "frp": 10.85,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Krasnosulinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.62943,
+          48.47287
+        ]
+      },
+      "properties": {
+        "frp": 1.43,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.93044,
+          51.13791
+        ]
+      },
+      "properties": {
+        "frp": 6.37,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.94584,
+          51.15656
+        ]
+      },
+      "properties": {
+        "frp": 0.94,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.32715,
+          46.3658
+        ]
+      },
+      "properties": {
+        "frp": 1.69,
+        "acq_date": "2026-11-28",
+        "acq_time": "2352",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Iakymivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.67959,
+          46.81355
+        ]
+      },
+      "properties": {
+        "frp": 3.3,
+        "acq_date": "2026-11-28",
+        "acq_time": "2352",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Berdians'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.68098,
+          46.81697
+        ]
+      },
+      "properties": {
+        "frp": 3.53,
+        "acq_date": "2026-11-28",
+        "acq_time": "2352",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Berdians'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           38.14427,
           47.08848
         ]
@@ -2412,6 +2564,63 @@
         "brightness": null,
         "NAME_1": "Lipetsk",
         "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.85481,
+          47.8368
+        ]
+      },
+      "properties": {
+        "frp": 16.83,
+        "acq_date": "2026-11-28",
+        "acq_time": "2307",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Krasnosulinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.15034,
+          47.87139
+        ]
+      },
+      "properties": {
+        "frp": 1.16,
+        "acq_date": "2026-11-29",
+        "acq_time": "47",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.26124,
+          50.54523
+        ]
+      },
+      "properties": {
+        "frp": 1.25,
+        "acq_date": "2026-11-29",
+        "acq_time": "47",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rivne",
+        "locality": "Zdolbunivs'kyi"
       }
     }
   ]

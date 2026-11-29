@@ -2114,6 +2114,318 @@
         "coordinates": [
           [
             [
+              39.86272,
+              47.82576
+            ],
+            [
+              39.86272,
+              47.84076
+            ],
+            [
+              39.84772,
+              47.84076
+            ],
+            [
+              39.84772,
+              47.82576
+            ],
+            [
+              39.86272,
+              47.82576
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 8.92,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Krasnosulinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.86256,
+              47.82782
+            ],
+            [
+              39.86256,
+              47.84282
+            ],
+            [
+              39.84756,
+              47.84282
+            ],
+            [
+              39.84756,
+              47.82782
+            ],
+            [
+              39.86256,
+              47.82782
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 10.85,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Krasnosulinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.63693,
+              48.46537
+            ],
+            [
+              34.63693,
+              48.48037
+            ],
+            [
+              34.62193,
+              48.48037
+            ],
+            [
+              34.62193,
+              48.46537
+            ],
+            [
+              34.63693,
+              48.46537
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.43,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.93794,
+              51.13041
+            ],
+            [
+              37.93794,
+              51.14541
+            ],
+            [
+              37.92294,
+              51.14541
+            ],
+            [
+              37.92294,
+              51.13041
+            ],
+            [
+              37.93794,
+              51.13041
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.37,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.95334,
+              51.14906
+            ],
+            [
+              37.95334,
+              51.16406
+            ],
+            [
+              37.93834,
+              51.16406
+            ],
+            [
+              37.93834,
+              51.14906
+            ],
+            [
+              37.95334,
+              51.14906
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.94,
+        "acq_date": "2026-11-28",
+        "acq_time": "2350",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.33465,
+              46.3583
+            ],
+            [
+              35.33465,
+              46.3733
+            ],
+            [
+              35.31965,
+              46.3733
+            ],
+            [
+              35.31965,
+              46.3583
+            ],
+            [
+              35.33465,
+              46.3583
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.69,
+        "acq_date": "2026-11-28",
+        "acq_time": "2352",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Iakymivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.68709,
+              46.80605
+            ],
+            [
+              36.68709,
+              46.82105
+            ],
+            [
+              36.67209,
+              46.82105
+            ],
+            [
+              36.67209,
+              46.80605
+            ],
+            [
+              36.68709,
+              46.80605
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.3,
+        "acq_date": "2026-11-28",
+        "acq_time": "2352",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Berdians'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.68848,
+              46.80947
+            ],
+            [
+              36.68848,
+              46.82447
+            ],
+            [
+              36.67348,
+              46.82447
+            ],
+            [
+              36.67348,
+              46.80947
+            ],
+            [
+              36.68848,
+              46.80947
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.53,
+        "acq_date": "2026-11-28",
+        "acq_time": "2352",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Berdians'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               38.15177,
               47.08098
             ],
@@ -4952,6 +5264,123 @@
         "brightness": null,
         "NAME_1": "Lipetsk",
         "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.86231,
+              47.829299999999996
+            ],
+            [
+              39.86231,
+              47.8443
+            ],
+            [
+              39.84731,
+              47.8443
+            ],
+            [
+              39.84731,
+              47.829299999999996
+            ],
+            [
+              39.86231,
+              47.829299999999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 16.83,
+        "acq_date": "2026-11-28",
+        "acq_time": "2307",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Krasnosulinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.15784,
+              47.86389
+            ],
+            [
+              35.15784,
+              47.87889
+            ],
+            [
+              35.14284,
+              47.87889
+            ],
+            [
+              35.14284,
+              47.86389
+            ],
+            [
+              35.15784,
+              47.86389
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.16,
+        "acq_date": "2026-11-29",
+        "acq_time": "47",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.26874,
+              50.537729999999996
+            ],
+            [
+              26.26874,
+              50.55273
+            ],
+            [
+              26.25374,
+              50.55273
+            ],
+            [
+              26.25374,
+              50.537729999999996
+            ],
+            [
+              26.26874,
+              50.537729999999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.25,
+        "acq_date": "2026-11-29",
+        "acq_time": "47",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rivne",
+        "locality": "Zdolbunivs'kyi"
       }
     }
   ]
