@@ -1802,6 +1802,84 @@
         "coordinates": [
           [
             [
+              37.93911,
+              51.12911
+            ],
+            [
+              37.93911,
+              51.14411
+            ],
+            [
+              37.92411,
+              51.14411
+            ],
+            [
+              37.92411,
+              51.12911
+            ],
+            [
+              37.93911,
+              51.12911
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 12.04,
+        "acq_date": "2026-11-30",
+        "acq_time": "919",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.52351,
+              47.18113
+            ],
+            [
+              37.52351,
+              47.196130000000004
+            ],
+            [
+              37.50851,
+              47.196130000000004
+            ],
+            [
+              37.50851,
+              47.18113
+            ],
+            [
+              37.52351,
+              47.18113
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.81,
+        "acq_date": "2026-11-30",
+        "acq_time": "1057",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Donets'k",
+        "locality": "Mariupol's'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               31.67802,
               45.25017
             ],
@@ -4328,6 +4406,84 @@
         "brightness": null,
         "NAME_1": "Dnipropetrovs'k",
         "locality": "KryvyiRig"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.82609,
+              50.44405
+            ],
+            [
+              27.82609,
+              50.45905
+            ],
+            [
+              27.81109,
+              50.45905
+            ],
+            [
+              27.81109,
+              50.44405
+            ],
+            [
+              27.82609,
+              50.44405
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.83,
+        "acq_date": "2026-11-30",
+        "acq_time": "1015",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zhytomyr",
+        "locality": "Novohrad-Volyns'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.0001,
+              52.83697
+            ],
+            [
+              30.0001,
+              52.85197
+            ],
+            [
+              29.9851,
+              52.85197
+            ],
+            [
+              29.9851,
+              52.83697
+            ],
+            [
+              30.0001,
+              52.83697
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.8,
+        "acq_date": "2026-11-30",
+        "acq_time": "1017",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
       }
     }
   ]
