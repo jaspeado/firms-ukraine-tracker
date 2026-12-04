@@ -1051,6 +1051,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.31692,
+          44.94903
+        ]
+      },
+      "properties": {
+        "frp": 3.01,
+        "acq_date": "2026-12-04",
+        "acq_time": "1123",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           33.3888,
           47.87084
         ]
