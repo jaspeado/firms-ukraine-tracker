@@ -8,201 +8,6 @@
         "coordinates": [
           [
             [
-              23.50429,
-              47.50899
-            ],
-            [
-              23.50429,
-              47.52399
-            ],
-            [
-              23.48929,
-              47.52399
-            ],
-            [
-              23.48929,
-              47.50899
-            ],
-            [
-              23.50429,
-              47.50899
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 2.4,
-        "acq_date": "2026-11-30",
-        "acq_time": "111",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              37.93911,
-              51.12911
-            ],
-            [
-              37.93911,
-              51.14411
-            ],
-            [
-              37.92411,
-              51.14411
-            ],
-            [
-              37.92411,
-              51.12911
-            ],
-            [
-              37.93911,
-              51.12911
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 12.04,
-        "acq_date": "2026-11-30",
-        "acq_time": "919",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Belgorod",
-        "locality": "Starooskol'skiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              37.52351,
-              47.18113
-            ],
-            [
-              37.52351,
-              47.196130000000004
-            ],
-            [
-              37.50851,
-              47.196130000000004
-            ],
-            [
-              37.50851,
-              47.18113
-            ],
-            [
-              37.52351,
-              47.18113
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 4.81,
-        "acq_date": "2026-11-30",
-        "acq_time": "1057",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Donets'k",
-        "locality": "Mariupol's'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              39.85865,
-              47.82628
-            ],
-            [
-              39.85865,
-              47.84128
-            ],
-            [
-              39.84365,
-              47.84128
-            ],
-            [
-              39.84365,
-              47.82628
-            ],
-            [
-              39.85865,
-              47.82628
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 3.89,
-        "acq_date": "2026-11-30",
-        "acq_time": "2313",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Krasnosulinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              39.85965,
-              47.82965
-            ],
-            [
-              39.85965,
-              47.84465
-            ],
-            [
-              39.84465,
-              47.84465
-            ],
-            [
-              39.84465,
-              47.82965
-            ],
-            [
-              39.85965,
-              47.82965
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 7.81,
-        "acq_date": "2026-11-30",
-        "acq_time": "2313",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Krasnosulinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               29.99557,
               52.838119999999996
             ],
@@ -2192,36 +1997,36 @@
         "coordinates": [
           [
             [
-              33.396300000000004,
-              47.86334
+              39.62603,
+              52.52864
             ],
             [
-              33.396300000000004,
-              47.87834
+              39.62603,
+              52.54364
             ],
             [
-              33.3813,
-              47.87834
+              39.61103,
+              52.54364
             ],
             [
-              33.3813,
-              47.86334
+              39.61103,
+              52.52864
             ],
             [
-              33.396300000000004,
-              47.86334
+              39.62603,
+              52.52864
             ]
           ]
         ]
       },
       "properties": {
-        "frp": 1.84,
-        "acq_date": "2026-11-30",
-        "acq_time": "30",
-        "satellite": "N20",
+        "frp": 1.7,
+        "acq_date": "2026-12-04",
+        "acq_time": "2335",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Dnipropetrovs'k",
-        "locality": "KryvyiRig"
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
       }
     },
     {
@@ -2231,36 +2036,36 @@
         "coordinates": [
           [
             [
-              27.82609,
-              50.44405
+              39.62895,
+              52.5351
             ],
             [
-              27.82609,
-              50.45905
+              39.62895,
+              52.5501
             ],
             [
-              27.81109,
-              50.45905
+              39.61395,
+              52.5501
             ],
             [
-              27.81109,
-              50.44405
+              39.61395,
+              52.5351
             ],
             [
-              27.82609,
-              50.44405
+              39.62895,
+              52.5351
             ]
           ]
         ]
       },
       "properties": {
-        "frp": 3.83,
-        "acq_date": "2026-11-30",
-        "acq_time": "1015",
-        "satellite": "N20",
+        "frp": 4.26,
+        "acq_date": "2026-12-04",
+        "acq_time": "2335",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Zhytomyr",
-        "locality": "Novohrad-Volyns'kyi"
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
       }
     },
     {
@@ -2270,36 +2075,36 @@
         "coordinates": [
           [
             [
-              30.0001,
-              52.83697
+              39.64154,
+              52.53646
             ],
             [
-              30.0001,
-              52.85197
+              39.64154,
+              52.55146
             ],
             [
-              29.9851,
-              52.85197
+              39.62654,
+              52.55146
             ],
             [
-              29.9851,
-              52.83697
+              39.62654,
+              52.53646
             ],
             [
-              30.0001,
-              52.83697
+              39.64154,
+              52.53646
             ]
           ]
         ]
       },
       "properties": {
-        "frp": 3.8,
-        "acq_date": "2026-11-30",
-        "acq_time": "1017",
-        "satellite": "N20",
+        "frp": 7.24,
+        "acq_date": "2026-12-04",
+        "acq_time": "2335",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Gomel",
-        "locality": "\u017dlobin"
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
       }
     },
     {
@@ -2309,36 +2114,114 @@
         "coordinates": [
           [
             [
-              39.85946,
-              47.82783
+              39.62366,
+              52.54988
             ],
             [
-              39.85946,
-              47.84283
+              39.62366,
+              52.56488
             ],
             [
-              39.84446,
-              47.84283
+              39.60866,
+              52.56488
             ],
             [
-              39.84446,
-              47.82783
+              39.60866,
+              52.54988
             ],
             [
-              39.85946,
-              47.82783
+              39.62366,
+              52.54988
             ]
           ]
         ]
       },
       "properties": {
-        "frp": 14.35,
-        "acq_date": "2026-11-30",
-        "acq_time": "2231",
-        "satellite": "N20",
+        "frp": 7.22,
+        "acq_date": "2026-12-04",
+        "acq_time": "2335",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Krasnosulinskiy rayon"
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.5818,
+              52.54994
+            ],
+            [
+              39.5818,
+              52.56494
+            ],
+            [
+              39.5668,
+              52.56494
+            ],
+            [
+              39.5668,
+              52.54994
+            ],
+            [
+              39.5818,
+              52.54994
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.17,
+        "acq_date": "2026-12-04",
+        "acq_time": "2335",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.70555,
+              52.55689
+            ],
+            [
+              39.70555,
+              52.57189
+            ],
+            [
+              39.69055,
+              52.57189
+            ],
+            [
+              39.69055,
+              52.55689
+            ],
+            [
+              39.70555,
+              52.55689
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.28,
+        "acq_date": "2026-12-04",
+        "acq_time": "2335",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
       }
     },
     {
@@ -4484,6 +4367,162 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.63247,
+              52.52743
+            ],
+            [
+              39.63247,
+              52.54243
+            ],
+            [
+              39.61747,
+              52.54243
+            ],
+            [
+              39.61747,
+              52.52743
+            ],
+            [
+              39.63247,
+              52.52743
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.15,
+        "acq_date": "2026-12-04",
+        "acq_time": "2254",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6339,
+              52.52713
+            ],
+            [
+              39.6339,
+              52.54213
+            ],
+            [
+              39.6189,
+              52.54213
+            ],
+            [
+              39.6189,
+              52.52713
+            ],
+            [
+              39.6339,
+              52.52713
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.23,
+        "acq_date": "2026-12-05",
+        "acq_time": "34",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.63665,
+              52.52868
+            ],
+            [
+              39.63665,
+              52.54368
+            ],
+            [
+              39.62165,
+              52.54368
+            ],
+            [
+              39.62165,
+              52.52868
+            ],
+            [
+              39.63665,
+              52.52868
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.81,
+        "acq_date": "2026-12-05",
+        "acq_time": "34",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.64434,
+              52.54054
+            ],
+            [
+              39.64434,
+              52.55554
+            ],
+            [
+              39.62934,
+              52.55554
+            ],
+            [
+              39.62934,
+              52.54054
+            ],
+            [
+              39.64434,
+              52.54054
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.11,
+        "acq_date": "2026-12-05",
+        "acq_time": "34",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
       }
     }
   ]
