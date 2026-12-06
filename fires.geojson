@@ -6,310 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.98807,
-          52.84562
-        ]
-      },
-      "properties": {
-        "frp": 6.32,
-        "acq_date": "2026-12-01",
-        "acq_time": "52",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Gomel",
-        "locality": "\u017dlobin"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.68079,
-          44.54062
-        ]
-      },
-      "properties": {
-        "frp": 1.88,
-        "acq_date": "2026-12-01",
-        "acq_time": "54",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Sevastopol'",
-        "locality": "Balaklavs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.67956,
-          44.54363
-        ]
-      },
-      "properties": {
-        "frp": 2.27,
-        "acq_date": "2026-12-01",
-        "acq_time": "54",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Sevastopol'",
-        "locality": "Balaklavs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.64508,
-          48.53445
-        ]
-      },
-      "properties": {
-        "frp": 18.79,
-        "acq_date": "2026-12-01",
-        "acq_time": "900",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Dnipropetrovs'k",
-        "locality": "Petrykivs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.93967,
-          45.60795
-        ]
-      },
-      "properties": {
-        "frp": 4.37,
-        "acq_date": "2026-12-01",
-        "acq_time": "1040",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.63035,
-          48.47229
-        ]
-      },
-      "properties": {
-        "frp": 2.95,
-        "acq_date": "2026-12-01",
-        "acq_time": "1040",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Dnipropetrovs'k",
-        "locality": "Dniprodzerzhyns'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.36802,
-          49.26509
-        ]
-      },
-      "properties": {
-        "frp": 7.54,
-        "acq_date": "2026-12-01",
-        "acq_time": "1040",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Kharkiv",
-        "locality": "Iziums'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.93017,
-          51.14208
-        ]
-      },
-      "properties": {
-        "frp": 4.65,
-        "acq_date": "2026-12-01",
-        "acq_time": "1040",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Belgorod",
-        "locality": "Starooskol'skiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.52361,
-          51.31913
-        ]
-      },
-      "properties": {
-        "frp": 2.37,
-        "acq_date": "2026-12-01",
-        "acq_time": "1040",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Kursk",
-        "locality": "Glushkovskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          32.1827,
-          52.01294
-        ]
-      },
-      "properties": {
-        "frp": 7.64,
-        "acq_date": "2026-12-01",
-        "acq_time": "1040",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Chernihiv",
-        "locality": "Shchors'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.60017,
-          51.99486
-        ]
-      },
-      "properties": {
-        "frp": 2.5,
-        "acq_date": "2026-12-01",
-        "acq_time": "1042",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Gomel",
-        "locality": "Kalinkavichy"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.73777,
-          45.55824
-        ]
-      },
-      "properties": {
-        "frp": 0.53,
-        "acq_date": "2026-12-01",
-        "acq_time": "2254",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Slavyanskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.65961,
-          46.43918
-        ]
-      },
-      "properties": {
-        "frp": 1.96,
-        "acq_date": "2026-12-01",
-        "acq_time": "2254",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Odessa",
-        "locality": "Ovidiopol's'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.85609,
-          47.83588
-        ]
-      },
-      "properties": {
-        "frp": 5.08,
-        "acq_date": "2026-12-01",
-        "acq_time": "2254",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Krasnosulinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.85084,
-          47.83634
-        ]
-      },
-      "properties": {
-        "frp": 5.2,
-        "acq_date": "2026-12-01",
-        "acq_time": "2254",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Krasnosulinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.34505,
-          48.07682
-        ]
-      },
-      "properties": {
-        "frp": 11.46,
-        "acq_date": "2026-12-01",
-        "acq_time": "2254",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Luhans'k",
-        "locality": "Roven'kivs'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           39.34587,
           48.07557
         ]
@@ -1089,18 +785,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.85536,
-          47.83723
+          37.92688,
+          51.13929
         ]
       },
       "properties": {
-        "frp": 18.42,
-        "acq_date": "2026-12-01",
-        "acq_time": "9",
-        "satellite": "N20",
+        "frp": 3.84,
+        "acq_date": "2026-12-05",
+        "acq_time": "2318",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Krasnosulinskiy rayon"
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
       }
     },
     {
@@ -1108,167 +804,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.30873,
-          48.1442
+          39.63384,
+          52.53323
         ]
       },
       "properties": {
-        "frp": 4.87,
-        "acq_date": "2026-12-01",
-        "acq_time": "9",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Donets'k",
-        "locality": "Novohrodivs'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.98835,
-          52.8488
-        ]
-      },
-      "properties": {
-        "frp": 3.38,
-        "acq_date": "2026-12-01",
-        "acq_time": "9",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Gomel",
-        "locality": "\u017dlobin"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.44939,
-          51.03222
-        ]
-      },
-      "properties": {
-        "frp": 5.39,
-        "acq_date": "2026-12-01",
-        "acq_time": "149",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zhytomyr",
-        "locality": "Olevs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.44441,
-          51.03502
-        ]
-      },
-      "properties": {
-        "frp": 3.88,
-        "acq_date": "2026-12-01",
-        "acq_time": "149",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zhytomyr",
-        "locality": "Olevs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          40.79622,
-          47.56417
-        ]
-      },
-      "properties": {
-        "frp": 3.54,
-        "acq_date": "2026-12-01",
-        "acq_time": "956",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Semikarakorskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          40.88212,
-          47.8132
-        ]
-      },
-      "properties": {
-        "frp": 2.76,
-        "acq_date": "2026-12-01",
-        "acq_time": "956",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Ust'-Donetskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          32.18346,
-          52.01038
-        ]
-      },
-      "properties": {
-        "frp": 3.74,
-        "acq_date": "2026-12-01",
-        "acq_time": "958",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Chernihiv",
-        "locality": "Shchors'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.84712,
-          47.83387
-        ]
-      },
-      "properties": {
-        "frp": 8.04,
-        "acq_date": "2026-12-01",
-        "acq_time": "2209",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Krasnosulinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.6321,
-          52.53302
-        ]
-      },
-      "properties": {
-        "frp": 1.97,
-        "acq_date": "2026-12-01",
-        "acq_time": "2350",
-        "satellite": "N20",
+        "frp": 10.33,
+        "acq_date": "2026-12-05",
+        "acq_time": "2318",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "Lipetsk",
         "locality": "Lipetskiy rayon"
@@ -1279,15 +823,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.56958,
-          52.55863
+          39.63842,
+          52.54686
         ]
       },
       "properties": {
-        "frp": 7.18,
-        "acq_date": "2026-12-01",
-        "acq_time": "2350",
-        "satellite": "N20",
+        "frp": 3.51,
+        "acq_date": "2026-12-05",
+        "acq_time": "2318",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "Lipetsk",
         "locality": "Lipetsk"
@@ -1298,18 +842,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.90433,
-          45.35474
+          39.6162,
+          52.55677
         ]
       },
       "properties": {
-        "frp": 1.25,
-        "acq_date": "2026-12-01",
-        "acq_time": "2352",
-        "satellite": "N20",
+        "frp": 5.98,
+        "acq_date": "2026-12-05",
+        "acq_time": "2318",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "",
-        "locality": ""
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
       }
     },
     {
@@ -1317,113 +861,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          30.89902,
-          45.35543
+          35.15474,
+          47.87688
         ]
       },
       "properties": {
-        "frp": 1.25,
-        "acq_date": "2026-12-01",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.92657,
-          45.37658
-        ]
-      },
-      "properties": {
-        "frp": 1.98,
-        "acq_date": "2026-12-01",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.65803,
-          46.43402
-        ]
-      },
-      "properties": {
-        "frp": 0.86,
-        "acq_date": "2026-12-01",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Odessa",
-        "locality": "Ovidiopol's'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.65986,
-          46.44098
-        ]
-      },
-      "properties": {
-        "frp": 3.28,
-        "acq_date": "2026-12-01",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Odessa",
-        "locality": "Ovidiopol's'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.1557,
-          47.87638
-        ]
-      },
-      "properties": {
-        "frp": 7.89,
-        "acq_date": "2026-12-01",
-        "acq_time": "2352",
-        "satellite": "N20",
+        "frp": 3.92,
+        "acq_date": "2026-12-05",
+        "acq_time": "2320",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "Zaporizhia",
         "locality": "Zaporiz'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.34525,
-          48.07846
-        ]
-      },
-      "properties": {
-        "frp": 7.85,
-        "acq_date": "2026-12-01",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Luhans'k",
-        "locality": "Roven'kivs'ka"
       }
     },
     {
