@@ -994,6 +994,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          32.46139,
+          52.36488
+        ]
+      },
+      "properties": {
+        "frp": 3.4,
+        "acq_date": "2026-12-06",
+        "acq_time": "1049",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Bryansk",
+        "locality": "Klimovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.46213,
+          52.36546
+        ]
+      },
+      "properties": {
+        "frp": 4.35,
+        "acq_date": "2026-12-06",
+        "acq_time": "1049",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Bryansk",
+        "locality": "Klimovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           36.98066,
           45.21393
         ]
@@ -1880,6 +1918,82 @@
         "brightness": null,
         "NAME_1": "Lipetsk",
         "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.62847,
+          48.47357
+        ]
+      },
+      "properties": {
+        "frp": 2.34,
+        "acq_date": "2026-12-06",
+        "acq_time": "1004",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.63553,
+          48.51911
+        ]
+      },
+      "properties": {
+        "frp": 2.31,
+        "acq_date": "2026-12-06",
+        "acq_time": "1004",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.46308,
+          52.36409
+        ]
+      },
+      "properties": {
+        "frp": 2.03,
+        "acq_date": "2026-12-06",
+        "acq_time": "1004",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Bryansk",
+        "locality": "Klimovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.41529,
+          46.52671
+        ]
+      },
+      "properties": {
+        "frp": 4.27,
+        "acq_date": "2026-12-06",
+        "acq_time": "1144",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Kherson",
+        "locality": "Bilozers'kyi"
       }
     }
   ]

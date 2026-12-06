@@ -2036,6 +2036,84 @@
         "coordinates": [
           [
             [
+              32.46889,
+              52.35738
+            ],
+            [
+              32.46889,
+              52.37238
+            ],
+            [
+              32.45389,
+              52.37238
+            ],
+            [
+              32.45389,
+              52.35738
+            ],
+            [
+              32.46889,
+              52.35738
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.4,
+        "acq_date": "2026-12-06",
+        "acq_time": "1049",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Bryansk",
+        "locality": "Klimovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.46963,
+              52.35796
+            ],
+            [
+              32.46963,
+              52.37296
+            ],
+            [
+              32.45463,
+              52.37296
+            ],
+            [
+              32.45463,
+              52.35796
+            ],
+            [
+              32.46963,
+              52.35796
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.35,
+        "acq_date": "2026-12-06",
+        "acq_time": "1049",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Bryansk",
+        "locality": "Klimovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               36.98816,
               45.20643
             ],
@@ -3860,6 +3938,162 @@
         "brightness": null,
         "NAME_1": "Lipetsk",
         "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.63597,
+              48.46607
+            ],
+            [
+              34.63597,
+              48.48107
+            ],
+            [
+              34.62097,
+              48.48107
+            ],
+            [
+              34.62097,
+              48.46607
+            ],
+            [
+              34.63597,
+              48.46607
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.34,
+        "acq_date": "2026-12-06",
+        "acq_time": "1004",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.64303,
+              48.51161
+            ],
+            [
+              34.64303,
+              48.52661
+            ],
+            [
+              34.62803,
+              48.52661
+            ],
+            [
+              34.62803,
+              48.51161
+            ],
+            [
+              34.64303,
+              48.51161
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.31,
+        "acq_date": "2026-12-06",
+        "acq_time": "1004",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.47058,
+              52.35659
+            ],
+            [
+              32.47058,
+              52.37159
+            ],
+            [
+              32.45558,
+              52.37159
+            ],
+            [
+              32.45558,
+              52.35659
+            ],
+            [
+              32.47058,
+              52.35659
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.03,
+        "acq_date": "2026-12-06",
+        "acq_time": "1004",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Bryansk",
+        "locality": "Klimovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.42279,
+              46.51921
+            ],
+            [
+              32.42279,
+              46.53421
+            ],
+            [
+              32.40779,
+              46.53421
+            ],
+            [
+              32.40779,
+              46.51921
+            ],
+            [
+              32.42279,
+              46.51921
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.27,
+        "acq_date": "2026-12-06",
+        "acq_time": "1144",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Kherson",
+        "locality": "Bilozers'kyi"
       }
     }
   ]
