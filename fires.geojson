@@ -861,6 +861,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.41751,
+          45.12357
+        ]
+      },
+      "properties": {
+        "frp": 1.77,
+        "acq_date": "2026-12-07",
+        "acq_time": "41",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.6315,
+          48.5192
+        ]
+      },
+      "properties": {
+        "frp": 2.39,
+        "acq_date": "2026-12-07",
+        "acq_time": "41",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           32.75739,
           49.58091
         ]
@@ -1405,6 +1443,120 @@
         "brightness": null,
         "NAME_1": "Kherson",
         "locality": "Bilozers'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.92722,
+          51.14079
+        ]
+      },
+      "properties": {
+        "frp": 14.11,
+        "acq_date": "2026-12-06",
+        "acq_time": "2356",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67506,
+          45.25704
+        ]
+      },
+      "properties": {
+        "frp": 3.13,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67022,
+          45.25777
+        ]
+      },
+      "properties": {
+        "frp": 6.23,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.15573,
+          47.87695
+        ]
+      },
+      "properties": {
+        "frp": 3.47,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.62948,
+          48.47355
+        ]
+      },
+      "properties": {
+        "frp": 2.55,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.8966,
+          50.69658
+        ]
+      },
+      "properties": {
+        "frp": 1.67,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Korochanskiy rayon"
       }
     }
   ]

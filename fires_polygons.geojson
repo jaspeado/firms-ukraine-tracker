@@ -1763,6 +1763,84 @@
         "coordinates": [
           [
             [
+              25.42501,
+              45.11607
+            ],
+            [
+              25.42501,
+              45.13107
+            ],
+            [
+              25.41001,
+              45.13107
+            ],
+            [
+              25.41001,
+              45.11607
+            ],
+            [
+              25.42501,
+              45.11607
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.77,
+        "acq_date": "2026-12-07",
+        "acq_time": "41",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.639,
+              48.5117
+            ],
+            [
+              34.639,
+              48.5267
+            ],
+            [
+              34.624,
+              48.5267
+            ],
+            [
+              34.624,
+              48.5117
+            ],
+            [
+              34.639,
+              48.5117
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.39,
+        "acq_date": "2026-12-07",
+        "acq_time": "41",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               32.76489,
               49.57341
             ],
@@ -2885,6 +2963,240 @@
         "brightness": null,
         "NAME_1": "Kherson",
         "locality": "Bilozers'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.93472,
+              51.13329
+            ],
+            [
+              37.93472,
+              51.14829
+            ],
+            [
+              37.91972,
+              51.14829
+            ],
+            [
+              37.91972,
+              51.13329
+            ],
+            [
+              37.93472,
+              51.13329
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 14.11,
+        "acq_date": "2026-12-06",
+        "acq_time": "2356",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.68256,
+              45.24954
+            ],
+            [
+              31.68256,
+              45.264540000000004
+            ],
+            [
+              31.667559999999998,
+              45.264540000000004
+            ],
+            [
+              31.667559999999998,
+              45.24954
+            ],
+            [
+              31.68256,
+              45.24954
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.13,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.67772,
+              45.25027
+            ],
+            [
+              31.67772,
+              45.26527
+            ],
+            [
+              31.66272,
+              45.26527
+            ],
+            [
+              31.66272,
+              45.25027
+            ],
+            [
+              31.67772,
+              45.25027
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.23,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.16323,
+              47.86945
+            ],
+            [
+              35.16323,
+              47.88445
+            ],
+            [
+              35.14823,
+              47.88445
+            ],
+            [
+              35.14823,
+              47.86945
+            ],
+            [
+              35.16323,
+              47.86945
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.47,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.63698,
+              48.46605
+            ],
+            [
+              34.63698,
+              48.48105
+            ],
+            [
+              34.62198,
+              48.48105
+            ],
+            [
+              34.62198,
+              48.46605
+            ],
+            [
+              34.63698,
+              48.46605
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.55,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.9041,
+              50.68908
+            ],
+            [
+              36.9041,
+              50.70408
+            ],
+            [
+              36.8891,
+              50.70408
+            ],
+            [
+              36.8891,
+              50.68908
+            ],
+            [
+              36.9041,
+              50.68908
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.67,
+        "acq_date": "2026-12-06",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Korochanskiy rayon"
       }
     }
   ]
