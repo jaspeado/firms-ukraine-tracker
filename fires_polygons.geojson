@@ -1295,6 +1295,84 @@
         "coordinates": [
           [
             [
+              37.73156,
+              45.00239
+            ],
+            [
+              37.73156,
+              45.01739
+            ],
+            [
+              37.71656,
+              45.01739
+            ],
+            [
+              37.71656,
+              45.00239
+            ],
+            [
+              37.73156,
+              45.00239
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.81,
+        "acq_date": "2026-12-08",
+        "acq_time": "1008",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.73668,
+              45.00331
+            ],
+            [
+              37.73668,
+              45.01831
+            ],
+            [
+              37.72168,
+              45.01831
+            ],
+            [
+              37.72168,
+              45.00331
+            ],
+            [
+              37.73668,
+              45.00331
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.33,
+        "acq_date": "2026-12-08",
+        "acq_time": "1008",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               39.63247,
               52.52743
             ],
@@ -2261,6 +2339,123 @@
         "brightness": null,
         "NAME_1": "Ivano-Frankivs'k",
         "locality": "Dolyns'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.73814,
+              45.00255
+            ],
+            [
+              37.73814,
+              45.01755
+            ],
+            [
+              37.72314,
+              45.01755
+            ],
+            [
+              37.72314,
+              45.00255
+            ],
+            [
+              37.73814,
+              45.00255
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.6,
+        "acq_date": "2026-12-08",
+        "acq_time": "1104",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.87029,
+              45.18245
+            ],
+            [
+              36.87029,
+              45.19745
+            ],
+            [
+              36.85529,
+              45.19745
+            ],
+            [
+              36.85529,
+              45.18245
+            ],
+            [
+              36.87029,
+              45.18245
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.57,
+        "acq_date": "2026-12-08",
+        "acq_time": "1104",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Temryukskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.86772,
+              45.18596
+            ],
+            [
+              36.86772,
+              45.20096
+            ],
+            [
+              36.85272,
+              45.20096
+            ],
+            [
+              36.85272,
+              45.18596
+            ],
+            [
+              36.86772,
+              45.18596
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.01,
+        "acq_date": "2026-12-08",
+        "acq_time": "1104",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Temryukskiy rayon"
       }
     }
   ]
