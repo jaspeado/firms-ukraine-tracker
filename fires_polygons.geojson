@@ -1217,6 +1217,552 @@
         "coordinates": [
           [
             [
+              28.72746,
+              44.70626
+            ],
+            [
+              28.72746,
+              44.72126
+            ],
+            [
+              28.71246,
+              44.72126
+            ],
+            [
+              28.71246,
+              44.70626
+            ],
+            [
+              28.72746,
+              44.70626
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.09,
+        "acq_date": "2026-12-09",
+        "acq_time": "949",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.72169,
+              44.71046
+            ],
+            [
+              28.72169,
+              44.72546
+            ],
+            [
+              28.70669,
+              44.72546
+            ],
+            [
+              28.70669,
+              44.71046
+            ],
+            [
+              28.72169,
+              44.71046
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 10.51,
+        "acq_date": "2026-12-09",
+        "acq_time": "949",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.72399,
+              44.71196
+            ],
+            [
+              28.72399,
+              44.72696
+            ],
+            [
+              28.70899,
+              44.72696
+            ],
+            [
+              28.70899,
+              44.71196
+            ],
+            [
+              28.72399,
+              44.71196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.66,
+        "acq_date": "2026-12-09",
+        "acq_time": "949",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.18198,
+              45.16304
+            ],
+            [
+              27.18198,
+              45.17804
+            ],
+            [
+              27.16698,
+              45.17804
+            ],
+            [
+              27.16698,
+              45.16304
+            ],
+            [
+              27.18198,
+              45.16304
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.53,
+        "acq_date": "2026-12-09",
+        "acq_time": "949",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.17814,
+              45.16897
+            ],
+            [
+              27.17814,
+              45.18397
+            ],
+            [
+              27.16314,
+              45.18397
+            ],
+            [
+              27.16314,
+              45.16897
+            ],
+            [
+              27.17814,
+              45.16897
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.53,
+        "acq_date": "2026-12-09",
+        "acq_time": "949",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.83958,
+              44.52882
+            ],
+            [
+              25.83958,
+              44.543820000000004
+            ],
+            [
+              25.82458,
+              44.543820000000004
+            ],
+            [
+              25.82458,
+              44.52882
+            ],
+            [
+              25.83958,
+              44.52882
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.7,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.40518,
+              44.63307
+            ],
+            [
+              26.40518,
+              44.64807
+            ],
+            [
+              26.39018,
+              44.64807
+            ],
+            [
+              26.39018,
+              44.63307
+            ],
+            [
+              26.40518,
+              44.63307
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 10.89,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.75754,
+              44.63424
+            ],
+            [
+              23.75754,
+              44.64924
+            ],
+            [
+              23.742539999999998,
+              44.64924
+            ],
+            [
+              23.742539999999998,
+              44.63424
+            ],
+            [
+              23.75754,
+              44.63424
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.47,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.7219,
+              44.71212
+            ],
+            [
+              28.7219,
+              44.72712
+            ],
+            [
+              28.7069,
+              44.72712
+            ],
+            [
+              28.7069,
+              44.71212
+            ],
+            [
+              28.7219,
+              44.71212
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 19.46,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.72779,
+              44.71259
+            ],
+            [
+              28.72779,
+              44.72759
+            ],
+            [
+              28.71279,
+              44.72759
+            ],
+            [
+              28.71279,
+              44.71259
+            ],
+            [
+              28.72779,
+              44.71259
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 19.46,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.74227,
+              45.01052
+            ],
+            [
+              25.74227,
+              45.02552
+            ],
+            [
+              25.72727,
+              45.02552
+            ],
+            [
+              25.72727,
+              45.01052
+            ],
+            [
+              25.74227,
+              45.01052
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 11.05,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.74215,
+              45.01112
+            ],
+            [
+              25.74215,
+              45.02612
+            ],
+            [
+              25.727149999999998,
+              45.02612
+            ],
+            [
+              25.727149999999998,
+              45.01112
+            ],
+            [
+              25.74215,
+              45.01112
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 17.18,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.9988,
+              45.05258
+            ],
+            [
+              24.9988,
+              45.06758
+            ],
+            [
+              24.9838,
+              45.06758
+            ],
+            [
+              24.9838,
+              45.05258
+            ],
+            [
+              24.9988,
+              45.05258
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 10.24,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.19463,
+              47.672489999999996
+            ],
+            [
+              27.19463,
+              47.68749
+            ],
+            [
+              27.17963,
+              47.68749
+            ],
+            [
+              27.17963,
+              47.672489999999996
+            ],
+            [
+              27.19463,
+              47.672489999999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 11.7,
+        "acq_date": "2026-12-09",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               39.6339,
               52.52713
             ],
@@ -2335,6 +2881,240 @@
         "frp": 0.9,
         "acq_date": "2026-12-09",
         "acq_time": "102",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.72399,
+              44.709179999999996
+            ],
+            [
+              28.72399,
+              44.72418
+            ],
+            [
+              28.70899,
+              44.72418
+            ],
+            [
+              28.70899,
+              44.709179999999996
+            ],
+            [
+              28.72399,
+              44.709179999999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 8.8,
+        "acq_date": "2026-12-09",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.72267,
+              44.71266
+            ],
+            [
+              28.72267,
+              44.72766
+            ],
+            [
+              28.70767,
+              44.72766
+            ],
+            [
+              28.70767,
+              44.71266
+            ],
+            [
+              28.72267,
+              44.71266
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 8.8,
+        "acq_date": "2026-12-09",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.47872,
+              44.90319
+            ],
+            [
+              27.47872,
+              44.91819
+            ],
+            [
+              27.46372,
+              44.91819
+            ],
+            [
+              27.46372,
+              44.90319
+            ],
+            [
+              27.47872,
+              44.90319
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.45,
+        "acq_date": "2026-12-09",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.926000000000002,
+              45.5607
+            ],
+            [
+              27.926000000000002,
+              45.5757
+            ],
+            [
+              27.911,
+              45.5757
+            ],
+            [
+              27.911,
+              45.5607
+            ],
+            [
+              27.926000000000002,
+              45.5607
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.2,
+        "acq_date": "2026-12-09",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.96934,
+              45.0301
+            ],
+            [
+              24.96934,
+              45.0451
+            ],
+            [
+              24.95434,
+              45.0451
+            ],
+            [
+              24.95434,
+              45.0301
+            ],
+            [
+              24.96934,
+              45.0301
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.33,
+        "acq_date": "2026-12-09",
+        "acq_time": "1227",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.96742,
+              45.03376
+            ],
+            [
+              24.96742,
+              45.04876
+            ],
+            [
+              24.95242,
+              45.04876
+            ],
+            [
+              24.95242,
+              45.03376
+            ],
+            [
+              24.96742,
+              45.03376
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.45,
+        "acq_date": "2026-12-09",
+        "acq_time": "1227",
         "satellite": "N20",
         "brightness": null,
         "NAME_1": "",
