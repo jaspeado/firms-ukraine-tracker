@@ -6,139 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.31692,
-          44.94903
-        ]
-      },
-      "properties": {
-        "frp": 3.01,
-        "acq_date": "2026-12-04",
-        "acq_time": "1123",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.61853,
-          52.53614
-        ]
-      },
-      "properties": {
-        "frp": 1.7,
-        "acq_date": "2026-12-04",
-        "acq_time": "2335",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.62145,
-          52.5426
-        ]
-      },
-      "properties": {
-        "frp": 4.26,
-        "acq_date": "2026-12-04",
-        "acq_time": "2335",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.63404,
-          52.54396
-        ]
-      },
-      "properties": {
-        "frp": 7.24,
-        "acq_date": "2026-12-04",
-        "acq_time": "2335",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.61616,
-          52.55738
-        ]
-      },
-      "properties": {
-        "frp": 7.22,
-        "acq_date": "2026-12-04",
-        "acq_time": "2335",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.5743,
-          52.55744
-        ]
-      },
-      "properties": {
-        "frp": 3.17,
-        "acq_date": "2026-12-04",
-        "acq_time": "2335",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.69805,
-          52.56439
-        ]
-      },
-      "properties": {
-        "frp": 4.28,
-        "acq_date": "2026-12-04",
-        "acq_time": "2335",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           37.92688,
           51.13929
         ]
@@ -671,18 +538,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.62497,
-          52.53493
+          39.23887,
+          45.20398
         ]
       },
       "properties": {
-        "frp": 6.15,
-        "acq_date": "2026-12-04",
-        "acq_time": "2254",
-        "satellite": "N20",
+        "frp": 13.64,
+        "acq_date": "2026-12-08",
+        "acq_time": "2222",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetskiy rayon"
+        "NAME_1": "Krasnodar",
+        "locality": "Dinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.23272,
+          45.20412
+        ]
+      },
+      "properties": {
+        "frp": 13.64,
+        "acq_date": "2026-12-08",
+        "acq_time": "2222",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Dinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.41985,
+          45.12233
+        ]
+      },
+      "properties": {
+        "frp": 0.93,
+        "acq_date": "2026-12-09",
+        "acq_time": "5",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     },
     {
@@ -1196,6 +1101,44 @@
         "brightness": null,
         "NAME_1": "Krasnodar",
         "locality": "Temryukskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.23647,
+          45.20284
+        ]
+      },
+      "properties": {
+        "frp": 15.56,
+        "acq_date": "2026-12-08",
+        "acq_time": "2320",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Dinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.41469,
+          45.12391
+        ]
+      },
+      "properties": {
+        "frp": 0.9,
+        "acq_date": "2026-12-09",
+        "acq_time": "102",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]
