@@ -6,101 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.92688,
-          51.13929
-        ]
-      },
-      "properties": {
-        "frp": 3.84,
-        "acq_date": "2026-12-05",
-        "acq_time": "2318",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Belgorod",
-        "locality": "Starooskol'skiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.63384,
-          52.53323
-        ]
-      },
-      "properties": {
-        "frp": 10.33,
-        "acq_date": "2026-12-05",
-        "acq_time": "2318",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.63842,
-          52.54686
-        ]
-      },
-      "properties": {
-        "frp": 3.51,
-        "acq_date": "2026-12-05",
-        "acq_time": "2318",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.6162,
-          52.55677
-        ]
-      },
-      "properties": {
-        "frp": 5.98,
-        "acq_date": "2026-12-05",
-        "acq_time": "2318",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.15474,
-          47.87688
-        ]
-      },
-      "properties": {
-        "frp": 3.92,
-        "acq_date": "2026-12-05",
-        "acq_time": "2320",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Zaporiz'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           39.63464,
           52.53466
         ]
@@ -861,18 +766,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.6264,
-          52.53463
+          28.30924,
+          44.23999
         ]
       },
       "properties": {
-        "frp": 6.23,
-        "acq_date": "2026-12-05",
-        "acq_time": "34",
-        "satellite": "N20",
+        "frp": 1.06,
+        "acq_date": "2026-12-09",
+        "acq_time": "2345",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetskiy rayon"
+        "NAME_1": "",
+        "locality": ""
       }
     },
     {
@@ -880,18 +785,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.62915,
-          52.53618
+          30.90535,
+          45.35396
         ]
       },
       "properties": {
-        "frp": 4.81,
-        "acq_date": "2026-12-05",
-        "acq_time": "34",
-        "satellite": "N20",
+        "frp": 1.45,
+        "acq_date": "2026-12-09",
+        "acq_time": "2345",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetskiy rayon"
+        "NAME_1": "",
+        "locality": ""
       }
     },
     {
@@ -899,18 +804,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.63684,
-          52.54804
+          30.90009,
+          45.35464
         ]
       },
       "properties": {
-        "frp": 6.11,
-        "acq_date": "2026-12-05",
-        "acq_time": "34",
-        "satellite": "N20",
+        "frp": 1.45,
+        "acq_date": "2026-12-09",
+        "acq_time": "2345",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Lipetsk",
-        "locality": "Lipetsk"
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.92735,
+          45.37571
+        ]
+      },
+      "properties": {
+        "frp": 2.4,
+        "acq_date": "2026-12-09",
+        "acq_time": "2345",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.57254,
+          46.64063
+        ]
+      },
+      "properties": {
+        "frp": 1.44,
+        "acq_date": "2026-12-09",
+        "acq_time": "2345",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     },
     {
@@ -1515,6 +1458,63 @@
         "frp": 7.45,
         "acq_date": "2026-12-09",
         "acq_time": "1227",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.23531,
+          45.20268
+        ]
+      },
+      "properties": {
+        "frp": 2.93,
+        "acq_date": "2026-12-09",
+        "acq_time": "2303",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Dinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67057,
+          45.25908
+        ]
+      },
+      "properties": {
+        "frp": 5.8,
+        "acq_date": "2026-12-10",
+        "acq_time": "41",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.30301,
+          44.2207
+        ]
+      },
+      "properties": {
+        "frp": 1.26,
+        "acq_date": "2026-12-10",
+        "acq_time": "43",
         "satellite": "N20",
         "brightness": null,
         "NAME_1": "",
