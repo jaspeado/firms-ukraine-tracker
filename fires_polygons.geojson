@@ -1334,6 +1334,240 @@
         "coordinates": [
           [
             [
+              25.42641,
+              45.11567
+            ],
+            [
+              25.42641,
+              45.13067
+            ],
+            [
+              25.41141,
+              45.13067
+            ],
+            [
+              25.41141,
+              45.11567
+            ],
+            [
+              25.42641,
+              45.11567
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.95,
+        "acq_date": "2026-12-10",
+        "acq_time": "2326",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.11787,
+              45.28376
+            ],
+            [
+              25.11787,
+              45.29876
+            ],
+            [
+              25.10287,
+              45.29876
+            ],
+            [
+              25.10287,
+              45.28376
+            ],
+            [
+              25.11787,
+              45.28376
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.22,
+        "acq_date": "2026-12-10",
+        "acq_time": "2326",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.30899,
+              44.21138
+            ],
+            [
+              27.30899,
+              44.22638
+            ],
+            [
+              27.29399,
+              44.22638
+            ],
+            [
+              27.29399,
+              44.21138
+            ],
+            [
+              27.30899,
+              44.21138
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.79,
+        "acq_date": "2026-12-11",
+        "acq_time": "109",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.92601,
+              44.86922
+            ],
+            [
+              25.92601,
+              44.88422
+            ],
+            [
+              25.91101,
+              44.88422
+            ],
+            [
+              25.91101,
+              44.86922
+            ],
+            [
+              25.92601,
+              44.86922
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.83,
+        "acq_date": "2026-12-11",
+        "acq_time": "109",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.91022,
+              45.34909
+            ],
+            [
+              30.91022,
+              45.36409
+            ],
+            [
+              30.89522,
+              45.36409
+            ],
+            [
+              30.89522,
+              45.34909
+            ],
+            [
+              30.91022,
+              45.34909
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.0,
+        "acq_date": "2026-12-11",
+        "acq_time": "1051",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.58083,
+              50.37357
+            ],
+            [
+              30.58083,
+              50.38857
+            ],
+            [
+              30.56583,
+              50.38857
+            ],
+            [
+              30.56583,
+              50.37357
+            ],
+            [
+              30.58083,
+              50.37357
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.94,
+        "acq_date": "2026-12-11",
+        "acq_time": "1051",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Kiev City",
+        "locality": "Holosi\u00efvs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               39.90323,
               48.4388
             ],
@@ -2300,6 +2534,123 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.65702,
+              48.52406
+            ],
+            [
+              34.65702,
+              48.53906
+            ],
+            [
+              34.64202,
+              48.53906
+            ],
+            [
+              34.64202,
+              48.52406
+            ],
+            [
+              34.65702,
+              48.52406
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.68,
+        "acq_date": "2026-12-11",
+        "acq_time": "22",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.42707,
+              45.11524
+            ],
+            [
+              25.42707,
+              45.13024
+            ],
+            [
+              25.41207,
+              45.13024
+            ],
+            [
+              25.41207,
+              45.11524
+            ],
+            [
+              25.42707,
+              45.11524
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.44,
+        "acq_date": "2026-12-11",
+        "acq_time": "24",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              32.66603,
+              46.50495
+            ],
+            [
+              32.66603,
+              46.51995
+            ],
+            [
+              32.65103,
+              46.51995
+            ],
+            [
+              32.65103,
+              46.50495
+            ],
+            [
+              32.66603,
+              46.50495
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.18,
+        "acq_date": "2026-12-11",
+        "acq_time": "24",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Kherson",
+        "locality": "Holoprystans'kyi"
       }
     }
   ]

@@ -652,6 +652,120 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.41891,
+          45.12317
+        ]
+      },
+      "properties": {
+        "frp": 0.95,
+        "acq_date": "2026-12-10",
+        "acq_time": "2326",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.11037,
+          45.29126
+        ]
+      },
+      "properties": {
+        "frp": 1.22,
+        "acq_date": "2026-12-10",
+        "acq_time": "2326",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.30149,
+          44.21888
+        ]
+      },
+      "properties": {
+        "frp": 1.79,
+        "acq_date": "2026-12-11",
+        "acq_time": "109",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.91851,
+          44.87672
+        ]
+      },
+      "properties": {
+        "frp": 0.83,
+        "acq_date": "2026-12-11",
+        "acq_time": "109",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90272,
+          45.35659
+        ]
+      },
+      "properties": {
+        "frp": 3.0,
+        "acq_date": "2026-12-11",
+        "acq_time": "1051",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.57333,
+          50.38107
+        ]
+      },
+      "properties": {
+        "frp": 2.94,
+        "acq_date": "2026-12-11",
+        "acq_time": "1051",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Kiev City",
+        "locality": "Holosi\u00efvs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           39.89573,
           48.4463
         ]
@@ -1120,6 +1234,63 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.64952,
+          48.53156
+        ]
+      },
+      "properties": {
+        "frp": 1.68,
+        "acq_date": "2026-12-11",
+        "acq_time": "22",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.41957,
+          45.12274
+        ]
+      },
+      "properties": {
+        "frp": 1.44,
+        "acq_date": "2026-12-11",
+        "acq_time": "24",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.65853,
+          46.51245
+        ]
+      },
+      "properties": {
+        "frp": 1.18,
+        "acq_date": "2026-12-11",
+        "acq_time": "24",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Kherson",
+        "locality": "Holoprystans'kyi"
       }
     }
   ]
