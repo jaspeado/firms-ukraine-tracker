@@ -8,240 +8,6 @@
         "coordinates": [
           [
             [
-              25.42501,
-              45.11607
-            ],
-            [
-              25.42501,
-              45.13107
-            ],
-            [
-              25.41001,
-              45.13107
-            ],
-            [
-              25.41001,
-              45.11607
-            ],
-            [
-              25.42501,
-              45.11607
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 1.77,
-        "acq_date": "2026-12-07",
-        "acq_time": "41",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              34.639,
-              48.5117
-            ],
-            [
-              34.639,
-              48.5267
-            ],
-            [
-              34.624,
-              48.5267
-            ],
-            [
-              34.624,
-              48.5117
-            ],
-            [
-              34.639,
-              48.5117
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 2.39,
-        "acq_date": "2026-12-07",
-        "acq_time": "41",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Dnipropetrovs'k",
-        "locality": "Petrykivs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              31.68263,
-              45.25023
-            ],
-            [
-              31.68263,
-              45.26523
-            ],
-            [
-              31.66763,
-              45.26523
-            ],
-            [
-              31.66763,
-              45.25023
-            ],
-            [
-              31.68263,
-              45.25023
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 8.94,
-        "acq_date": "2026-12-07",
-        "acq_time": "1025",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              38.28498,
-              46.71862
-            ],
-            [
-              38.28498,
-              46.73362
-            ],
-            [
-              38.26998,
-              46.73362
-            ],
-            [
-              38.26998,
-              46.71862
-            ],
-            [
-              38.28498,
-              46.71862
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 0.45,
-        "acq_date": "2026-12-07",
-        "acq_time": "2241",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Eysk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              37.75113,
-              47.96602
-            ],
-            [
-              37.75113,
-              47.98102
-            ],
-            [
-              37.73613,
-              47.98102
-            ],
-            [
-              37.73613,
-              47.96602
-            ],
-            [
-              37.75113,
-              47.96602
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 6.12,
-        "acq_date": "2026-12-07",
-        "acq_time": "2241",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Donets'k",
-        "locality": "Donets'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              37.75026,
-              47.96653
-            ],
-            [
-              37.75026,
-              47.98153
-            ],
-            [
-              37.73526,
-              47.98153
-            ],
-            [
-              37.73526,
-              47.96653
-            ],
-            [
-              37.75026,
-              47.96653
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 6.95,
-        "acq_date": "2026-12-07",
-        "acq_time": "2241",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Donets'k",
-        "locality": "Donets'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               25.42561,
               45.11453
             ],
@@ -1568,153 +1334,36 @@
         "coordinates": [
           [
             [
-              39.90323,
-              48.4388
+              23.92781,
+              48.96389
             ],
             [
-              39.90323,
-              48.4538
+              23.92781,
+              48.97889
             ],
             [
-              39.88823,
-              48.4538
+              23.91281,
+              48.97889
             ],
             [
-              39.88823,
-              48.4388
+              23.91281,
+              48.96389
             ],
             [
-              39.90323,
-              48.4388
+              23.92781,
+              48.96389
             ]
           ]
         ]
       },
       "properties": {
-        "frp": 2.34,
-        "acq_date": "2026-12-07",
-        "acq_time": "2337",
-        "satellite": "N20",
+        "frp": 1.37,
+        "acq_date": "2026-12-12",
+        "acq_time": "47",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Kamenskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              25.1151,
-              45.28358
-            ],
-            [
-              25.1151,
-              45.29858
-            ],
-            [
-              25.1001,
-              45.29858
-            ],
-            [
-              25.1001,
-              45.28358
-            ],
-            [
-              25.1151,
-              45.28358
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 0.61,
-        "acq_date": "2026-12-07",
-        "acq_time": "2339",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              36.75544,
-              46.780499999999996
-            ],
-            [
-              36.75544,
-              46.7955
-            ],
-            [
-              36.74044,
-              46.7955
-            ],
-            [
-              36.74044,
-              46.780499999999996
-            ],
-            [
-              36.75544,
-              46.780499999999996
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 0.6,
-        "acq_date": "2026-12-07",
-        "acq_time": "2339",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Berdians'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              35.72309,
-              47.25567
-            ],
-            [
-              35.72309,
-              47.27067
-            ],
-            [
-              35.70809,
-              47.27067
-            ],
-            [
-              35.70809,
-              47.25567
-            ],
-            [
-              35.72309,
-              47.25567
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 4.21,
-        "acq_date": "2026-12-07",
-        "acq_time": "2339",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Tokmats'kyi"
+        "NAME_1": "Ivano-Frankivs'k",
+        "locality": "Dolyns'kyi"
       }
     },
     {
@@ -2651,6 +2300,84 @@
         "brightness": null,
         "NAME_1": "Kherson",
         "locality": "Holoprystans'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.92201,
+              48.9659
+            ],
+            [
+              23.92201,
+              48.9809
+            ],
+            [
+              23.90701,
+              48.9809
+            ],
+            [
+              23.90701,
+              48.9659
+            ],
+            [
+              23.92201,
+              48.9659
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.27,
+        "acq_date": "2026-12-12",
+        "acq_time": "5",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Ivano-Frankivs'k",
+        "locality": "Dolyns'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.921400000000002,
+              48.96622
+            ],
+            [
+              23.921400000000002,
+              48.98122
+            ],
+            [
+              23.9064,
+              48.98122
+            ],
+            [
+              23.9064,
+              48.96622
+            ],
+            [
+              23.921400000000002,
+              48.96622
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.17,
+        "acq_date": "2026-12-12",
+        "acq_time": "143",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Ivano-Frankivs'k",
+        "locality": "Dolyns'kyi"
       }
     }
   ]

@@ -6,120 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.41751,
-          45.12357
-        ]
-      },
-      "properties": {
-        "frp": 1.77,
-        "acq_date": "2026-12-07",
-        "acq_time": "41",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.6315,
-          48.5192
-        ]
-      },
-      "properties": {
-        "frp": 2.39,
-        "acq_date": "2026-12-07",
-        "acq_time": "41",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Dnipropetrovs'k",
-        "locality": "Petrykivs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.67513,
-          45.25773
-        ]
-      },
-      "properties": {
-        "frp": 8.94,
-        "acq_date": "2026-12-07",
-        "acq_time": "1025",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.27748,
-          46.72612
-        ]
-      },
-      "properties": {
-        "frp": 0.45,
-        "acq_date": "2026-12-07",
-        "acq_time": "2241",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Eysk"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.74363,
-          47.97352
-        ]
-      },
-      "properties": {
-        "frp": 6.12,
-        "acq_date": "2026-12-07",
-        "acq_time": "2241",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Donets'k",
-        "locality": "Donets'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.74276,
-          47.97403
-        ]
-      },
-      "properties": {
-        "frp": 6.95,
-        "acq_date": "2026-12-07",
-        "acq_time": "2241",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Donets'k",
-        "locality": "Donets'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.41811,
           45.12203
         ]
@@ -766,75 +652,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          39.89573,
-          48.4463
+          23.92031,
+          48.97139
         ]
       },
       "properties": {
-        "frp": 2.34,
-        "acq_date": "2026-12-07",
-        "acq_time": "2337",
-        "satellite": "N20",
+        "frp": 1.37,
+        "acq_date": "2026-12-12",
+        "acq_time": "47",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Rostov",
-        "locality": "Kamenskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.1076,
-          45.29108
-        ]
-      },
-      "properties": {
-        "frp": 0.61,
-        "acq_date": "2026-12-07",
-        "acq_time": "2339",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          36.74794,
-          46.788
-        ]
-      },
-      "properties": {
-        "frp": 0.6,
-        "acq_date": "2026-12-07",
-        "acq_time": "2339",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Berdians'ka"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          35.71559,
-          47.26317
-        ]
-      },
-      "properties": {
-        "frp": 4.21,
-        "acq_date": "2026-12-07",
-        "acq_time": "2339",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Tokmats'kyi"
+        "NAME_1": "Ivano-Frankivs'k",
+        "locality": "Dolyns'kyi"
       }
     },
     {
@@ -1291,6 +1120,44 @@
         "brightness": null,
         "NAME_1": "Kherson",
         "locality": "Holoprystans'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.91451,
+          48.9734
+        ]
+      },
+      "properties": {
+        "frp": 1.27,
+        "acq_date": "2026-12-12",
+        "acq_time": "5",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Ivano-Frankivs'k",
+        "locality": "Dolyns'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9139,
+          48.97372
+        ]
+      },
+      "properties": {
+        "frp": 1.17,
+        "acq_date": "2026-12-12",
+        "acq_time": "143",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Ivano-Frankivs'k",
+        "locality": "Dolyns'kyi"
       }
     }
   ]
