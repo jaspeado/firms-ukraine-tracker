@@ -576,6 +576,196 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          30.90123,
+          45.35312
+        ]
+      },
+      "properties": {
+        "frp": 3.0,
+        "acq_date": "2026-12-12",
+        "acq_time": "2248",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67332,
+          45.2555
+        ]
+      },
+      "properties": {
+        "frp": 10.69,
+        "acq_date": "2026-12-13",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90589,
+          45.35602
+        ]
+      },
+      "properties": {
+        "frp": 3.32,
+        "acq_date": "2026-12-13",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.93121,
+          45.37239
+        ]
+      },
+      "properties": {
+        "frp": 1.03,
+        "acq_date": "2026-12-13",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.92595,
+          45.37362
+        ]
+      },
+      "properties": {
+        "frp": 1.1,
+        "acq_date": "2026-12-13",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.70883,
+          48.97465
+        ]
+      },
+      "properties": {
+        "frp": 1.72,
+        "acq_date": "2026-12-13",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Ivano-Frankivs'k",
+        "locality": "Tysmenyts'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.06276,
+          49.36786
+        ]
+      },
+      "properties": {
+        "frp": 0.85,
+        "acq_date": "2026-12-13",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Cherkasy",
+        "locality": "Cherkas'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.10694,
+          44.07858
+        ]
+      },
+      "properties": {
+        "frp": 0.91,
+        "acq_date": "2026-12-13",
+        "acq_time": "30",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67211,
+          45.25884
+        ]
+      },
+      "properties": {
+        "frp": 8.48,
+        "acq_date": "2026-12-13",
+        "acq_time": "1015",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90231,
+          45.35387
+        ]
+      },
+      "properties": {
+        "frp": 2.68,
+        "acq_date": "2026-12-13",
+        "acq_time": "1015",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.41469,
           45.12391
         ]
@@ -987,6 +1177,120 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.9024,
+          45.35814
+        ]
+      },
+      "properties": {
+        "frp": 2.99,
+        "acq_date": "2026-12-12",
+        "acq_time": "2345",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.92506,
+          45.37432
+        ]
+      },
+      "properties": {
+        "frp": 1.56,
+        "acq_date": "2026-12-12",
+        "acq_time": "2345",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.06592,
+          49.37081
+        ]
+      },
+      "properties": {
+        "frp": 1.02,
+        "acq_date": "2026-12-12",
+        "acq_time": "2345",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Cherkasy",
+        "locality": "Cherkas'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.41288,
+          45.12298
+        ]
+      },
+      "properties": {
+        "frp": 1.33,
+        "acq_date": "2026-12-13",
+        "acq_time": "126",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.06157,
+          49.37362
+        ]
+      },
+      "properties": {
+        "frp": 2.52,
+        "acq_date": "2026-12-13",
+        "acq_time": "126",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Cherkasy",
+        "locality": "Cherkas'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.06163,
+          49.37364
+        ]
+      },
+      "properties": {
+        "frp": 1.93,
+        "acq_date": "2026-12-13",
+        "acq_time": "126",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Cherkasy",
+        "locality": "Cherkas'kyi"
       }
     }
   ]
