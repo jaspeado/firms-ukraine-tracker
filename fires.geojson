@@ -6,101 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.41811,
-          45.12203
-        ]
-      },
-      "properties": {
-        "frp": 1.21,
-        "acq_date": "2026-12-08",
-        "acq_time": "24",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.72406,
-          45.00989
-        ]
-      },
-      "properties": {
-        "frp": 2.81,
-        "acq_date": "2026-12-08",
-        "acq_time": "1008",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Krymskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.72918,
-          45.01081
-        ]
-      },
-      "properties": {
-        "frp": 5.33,
-        "acq_date": "2026-12-08",
-        "acq_time": "1008",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Krymskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.23887,
-          45.20398
-        ]
-      },
-      "properties": {
-        "frp": 13.64,
-        "acq_date": "2026-12-08",
-        "acq_time": "2222",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Dinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.23272,
-          45.20412
-        ]
-      },
-      "properties": {
-        "frp": 13.64,
-        "acq_date": "2026-12-08",
-        "acq_time": "2222",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Dinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.41985,
           45.12233
         ]
@@ -671,101 +576,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          23.91813,
-          48.97122
-        ]
-      },
-      "properties": {
-        "frp": 1.94,
-        "acq_date": "2026-12-08",
-        "acq_time": "119",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Ivano-Frankivs'k",
-        "locality": "Dolyns'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.73064,
-          45.01005
-        ]
-      },
-      "properties": {
-        "frp": 7.6,
-        "acq_date": "2026-12-08",
-        "acq_time": "1104",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Krymskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          36.86279,
-          45.18995
-        ]
-      },
-      "properties": {
-        "frp": 4.57,
-        "acq_date": "2026-12-08",
-        "acq_time": "1104",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Temryukskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          36.86022,
-          45.19346
-        ]
-      },
-      "properties": {
-        "frp": 5.01,
-        "acq_date": "2026-12-08",
-        "acq_time": "1104",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Temryukskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          39.23647,
-          45.20284
-        ]
-      },
-      "properties": {
-        "frp": 15.56,
-        "acq_date": "2026-12-08",
-        "acq_time": "2320",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Dinskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.41469,
           45.12391
         ]
@@ -1158,6 +968,25 @@
         "brightness": null,
         "NAME_1": "Ivano-Frankivs'k",
         "locality": "Dolyns'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.71274,
+          44.44911
+        ]
+      },
+      "properties": {
+        "frp": 5.09,
+        "acq_date": "2026-12-12",
+        "acq_time": "1129",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]
