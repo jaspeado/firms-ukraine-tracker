@@ -6,101 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          28.65063,
-          45.24669
-        ]
-      },
-      "properties": {
-        "frp": 3.03,
-        "acq_date": "2026-12-10",
-        "acq_time": "1110",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Odessa",
-        "locality": "Reniis'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.6714,
-          45.25898
-        ]
-      },
-      "properties": {
-        "frp": 3.83,
-        "acq_date": "2026-12-10",
-        "acq_time": "1110",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.91677,
-          45.59424
-        ]
-      },
-      "properties": {
-        "frp": 5.63,
-        "acq_date": "2026-12-10",
-        "acq_time": "1110",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.41891,
-          45.12317
-        ]
-      },
-      "properties": {
-        "frp": 0.95,
-        "acq_date": "2026-12-10",
-        "acq_time": "2326",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.11037,
-          45.29126
-        ]
-      },
-      "properties": {
-        "frp": 1.22,
-        "acq_date": "2026-12-10",
-        "acq_time": "2326",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           27.30149,
           44.21888
         ]
@@ -937,15 +842,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          31.67057,
-          45.25908
+          30.90313,
+          45.35321
         ]
       },
       "properties": {
-        "frp": 5.8,
-        "acq_date": "2026-12-10",
-        "acq_time": "41",
-        "satellite": "N20",
+        "frp": 0.55,
+        "acq_date": "2026-12-14",
+        "acq_time": "2352",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "",
         "locality": ""
@@ -956,15 +861,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.30301,
-          44.2207
+          30.90409,
+          45.3565
         ]
       },
       "properties": {
-        "frp": 1.26,
-        "acq_date": "2026-12-10",
-        "acq_time": "43",
-        "satellite": "N20",
+        "frp": 1.84,
+        "acq_date": "2026-12-14",
+        "acq_time": "2352",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "",
         "locality": ""
@@ -975,110 +880,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.76467,
-          44.75024
+          22.86703,
+          45.9544
         ]
       },
       "properties": {
-        "frp": 3.38,
-        "acq_date": "2026-12-10",
-        "acq_time": "1028",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.76222,
-          44.75093
-        ]
-      },
-      "properties": {
-        "frp": 6.96,
-        "acq_date": "2026-12-10",
-        "acq_time": "1028",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.90604,
-          45.35592
-        ]
-      },
-      "properties": {
-        "frp": 1.86,
-        "acq_date": "2026-12-10",
-        "acq_time": "1028",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          27.91801,
-          45.59194
-        ]
-      },
-      "properties": {
-        "frp": 4.53,
-        "acq_date": "2026-12-10",
-        "acq_time": "1028",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.67726,
-          45.2557
-        ]
-      },
-      "properties": {
-        "frp": 6.95,
-        "acq_date": "2026-12-10",
-        "acq_time": "1208",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          29.25173,
-          45.40857
-        ]
-      },
-      "properties": {
-        "frp": 5.23,
-        "acq_date": "2026-12-10",
-        "acq_time": "1208",
-        "satellite": "N20",
+        "frp": 1.84,
+        "acq_date": "2026-12-15",
+        "acq_time": "132",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "",
         "locality": ""
@@ -1861,6 +1671,177 @@
         "brightness": null,
         "NAME_1": "Poltava",
         "locality": "Mashivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.62841,
+          52.53711
+        ]
+      },
+      "properties": {
+        "frp": 7.72,
+        "acq_date": "2026-12-14",
+        "acq_time": "2305",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.62849,
+          52.53829
+        ]
+      },
+      "properties": {
+        "frp": 6.72,
+        "acq_date": "2026-12-14",
+        "acq_time": "2305",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.57251,
+          52.55829
+        ]
+      },
+      "properties": {
+        "frp": 3.42,
+        "acq_date": "2026-12-14",
+        "acq_time": "2305",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90395,
+          45.35826
+        ]
+      },
+      "properties": {
+        "frp": 2.52,
+        "acq_date": "2026-12-15",
+        "acq_time": "47",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.93023,
+          45.37727
+        ]
+      },
+      "properties": {
+        "frp": 2.76,
+        "acq_date": "2026-12-15",
+        "acq_time": "47",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.86877,
+          45.95479
+        ]
+      },
+      "properties": {
+        "frp": 1.09,
+        "acq_date": "2026-12-15",
+        "acq_time": "49",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.64939,
+          44.21295
+        ]
+      },
+      "properties": {
+        "frp": 2.7,
+        "acq_date": "2026-12-15",
+        "acq_time": "1034",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67531,
+          45.25608
+        ]
+      },
+      "properties": {
+        "frp": 5.09,
+        "acq_date": "2026-12-15",
+        "acq_time": "1034",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.62643,
+          44.26871
+        ]
+      },
+      "properties": {
+        "frp": 3.22,
+        "acq_date": "2026-12-15",
+        "acq_time": "1214",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]
