@@ -6,82 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          27.30149,
-          44.21888
-        ]
-      },
-      "properties": {
-        "frp": 1.79,
-        "acq_date": "2026-12-11",
-        "acq_time": "109",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.91851,
-          44.87672
-        ]
-      },
-      "properties": {
-        "frp": 0.83,
-        "acq_date": "2026-12-11",
-        "acq_time": "109",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.90272,
-          45.35659
-        ]
-      },
-      "properties": {
-        "frp": 3.0,
-        "acq_date": "2026-12-11",
-        "acq_time": "1051",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.57333,
-          50.38107
-        ]
-      },
-      "properties": {
-        "frp": 2.94,
-        "acq_date": "2026-12-11",
-        "acq_time": "1051",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Kiev City",
-        "locality": "Holosi\u00efvs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           23.92031,
           48.97139
         ]
@@ -899,18 +823,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.64952,
-          48.53156
+          37.93128,
+          51.13993
         ]
       },
       "properties": {
-        "frp": 1.68,
-        "acq_date": "2026-12-11",
-        "acq_time": "22",
-        "satellite": "N20",
+        "frp": 18.28,
+        "acq_date": "2026-12-15",
+        "acq_time": "2330",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Dnipropetrovs'k",
-        "locality": "Petrykivs'kyi"
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
       }
     },
     {
@@ -918,15 +842,34 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.41957,
-          45.12274
+          33.85904,
+          44.77212
+        ]
+      },
+      "properties": {
+        "frp": 1.0,
+        "acq_date": "2026-12-15",
+        "acq_time": "2333",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.89984,
+          45.35352
         ]
       },
       "properties": {
         "frp": 1.44,
-        "acq_date": "2026-12-11",
-        "acq_time": "24",
-        "satellite": "N20",
+        "acq_date": "2026-12-15",
+        "acq_time": "2333",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "",
         "locality": ""
@@ -937,18 +880,56 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          32.65853,
-          46.51245
+          30.90062,
+          45.35735
         ]
       },
       "properties": {
-        "frp": 1.18,
-        "acq_date": "2026-12-11",
-        "acq_time": "24",
-        "satellite": "N20",
+        "frp": 1.44,
+        "acq_date": "2026-12-15",
+        "acq_time": "2333",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Kherson",
-        "locality": "Holoprystans'kyi"
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.57497,
+          52.55857
+        ]
+      },
+      "properties": {
+        "frp": 11.93,
+        "acq_date": "2026-12-16",
+        "acq_time": "111",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4178,
+          45.12482
+        ]
+      },
+      "properties": {
+        "frp": 1.43,
+        "acq_date": "2026-12-16",
+        "acq_time": "113",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     },
     {
@@ -1838,6 +1819,177 @@
         "frp": 3.22,
         "acq_date": "2026-12-15",
         "acq_time": "1214",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.9276,
+          51.13926
+        ]
+      },
+      "properties": {
+        "frp": 3.03,
+        "acq_date": "2026-12-15",
+        "acq_time": "2248",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.66174,
+          45.25934
+        ]
+      },
+      "properties": {
+        "frp": 2.21,
+        "acq_date": "2026-12-15",
+        "acq_time": "2250",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67047,
+          45.25936
+        ]
+      },
+      "properties": {
+        "frp": 2.21,
+        "acq_date": "2026-12-15",
+        "acq_time": "2250",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.66479,
+          45.26009
+        ]
+      },
+      "properties": {
+        "frp": 4.18,
+        "acq_date": "2026-12-15",
+        "acq_time": "2250",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.89746,
+          45.35861
+        ]
+      },
+      "properties": {
+        "frp": 2.22,
+        "acq_date": "2026-12-15",
+        "acq_time": "2250",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.93138,
+          51.14042
+        ]
+      },
+      "properties": {
+        "frp": 4.3,
+        "acq_date": "2026-12-16",
+        "acq_time": "28",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Belgorod",
+        "locality": "Starooskol'skiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90278,
+          45.35485
+        ]
+      },
+      "properties": {
+        "frp": 3.27,
+        "acq_date": "2026-12-16",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90386,
+          45.35596
+        ]
+      },
+      "properties": {
+        "frp": 2.65,
+        "acq_date": "2026-12-16",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.92707,
+          45.3755
+        ]
+      },
+      "properties": {
+        "frp": 2.19,
+        "acq_date": "2026-12-16",
+        "acq_time": "30",
         "satellite": "N20",
         "brightness": null,
         "NAME_1": "",
