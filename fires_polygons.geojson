@@ -1919,6 +1919,123 @@
         "coordinates": [
           [
             [
+              22.63636,
+              44.19676
+            ],
+            [
+              22.63636,
+              44.21176
+            ],
+            [
+              22.62136,
+              44.21176
+            ],
+            [
+              22.62136,
+              44.19676
+            ],
+            [
+              22.63636,
+              44.19676
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 18.19,
+        "acq_date": "2026-12-16",
+        "acq_time": "1057",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.63493,
+              44.2004
+            ],
+            [
+              22.63493,
+              44.2154
+            ],
+            [
+              22.61993,
+              44.2154
+            ],
+            [
+              22.61993,
+              44.2004
+            ],
+            [
+              22.63493,
+              44.2004
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.11,
+        "acq_date": "2026-12-16",
+        "acq_time": "1057",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.68333,
+              45.2513
+            ],
+            [
+              31.68333,
+              45.2663
+            ],
+            [
+              31.66833,
+              45.2663
+            ],
+            [
+              31.66833,
+              45.2513
+            ],
+            [
+              31.68333,
+              45.2513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.03,
+        "acq_date": "2026-12-16",
+        "acq_time": "1057",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               23.92201,
               48.9659
             ],
@@ -4094,6 +4211,45 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.87888,
+              45.4196
+            ],
+            [
+              36.87888,
+              45.4346
+            ],
+            [
+              36.86388,
+              45.4346
+            ],
+            [
+              36.86388,
+              45.4196
+            ],
+            [
+              36.87888,
+              45.4196
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.27,
+        "acq_date": "2026-12-16",
+        "acq_time": "1013",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Temryukskiy rayon"
       }
     }
   ]
