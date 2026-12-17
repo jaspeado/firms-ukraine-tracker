@@ -1051,6 +1051,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          26.05065,
+          44.02847
+        ]
+      },
+      "properties": {
+        "frp": 18.88,
+        "acq_date": "2026-12-17",
+        "acq_time": "1221",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.41288,
           45.12298
         ]
@@ -2070,6 +2089,44 @@
         "brightness": null,
         "NAME_1": "Zaporizhia",
         "locality": "Prymors'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.77672,
+          44.32364
+        ]
+      },
+      "properties": {
+        "frp": 4.76,
+        "acq_date": "2026-12-17",
+        "acq_time": "1136",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.77587,
+          44.32701
+        ]
+      },
+      "properties": {
+        "frp": 4.76,
+        "acq_date": "2026-12-17",
+        "acq_time": "1136",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]

@@ -2153,6 +2153,45 @@
         "coordinates": [
           [
             [
+              26.05815,
+              44.02097
+            ],
+            [
+              26.05815,
+              44.03597
+            ],
+            [
+              26.04315,
+              44.03597
+            ],
+            [
+              26.04315,
+              44.02097
+            ],
+            [
+              26.05815,
+              44.02097
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 18.88,
+        "acq_date": "2026-12-17",
+        "acq_time": "1221",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               25.42038,
               45.11548
             ],
@@ -4250,6 +4289,84 @@
         "brightness": null,
         "NAME_1": "Zaporizhia",
         "locality": "Prymors'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.78422,
+              44.31614
+            ],
+            [
+              22.78422,
+              44.33114
+            ],
+            [
+              22.76922,
+              44.33114
+            ],
+            [
+              22.76922,
+              44.31614
+            ],
+            [
+              22.78422,
+              44.31614
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.76,
+        "acq_date": "2026-12-17",
+        "acq_time": "1136",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.78337,
+              44.31951
+            ],
+            [
+              22.78337,
+              44.33451
+            ],
+            [
+              22.76837,
+              44.33451
+            ],
+            [
+              22.76837,
+              44.31951
+            ],
+            [
+              22.78337,
+              44.31951
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.76,
+        "acq_date": "2026-12-17",
+        "acq_time": "1136",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]
