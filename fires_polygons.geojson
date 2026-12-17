@@ -1958,6 +1958,201 @@
         "coordinates": [
           [
             [
+              38.35628,
+              48.95568
+            ],
+            [
+              38.35628,
+              48.97068
+            ],
+            [
+              38.34128,
+              48.97068
+            ],
+            [
+              38.34128,
+              48.95568
+            ],
+            [
+              38.35628,
+              48.95568
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.91,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Luhans'k",
+        "locality": "Lysychans'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.35785,
+              48.95645
+            ],
+            [
+              38.35785,
+              48.97145
+            ],
+            [
+              38.34285,
+              48.97145
+            ],
+            [
+              38.34285,
+              48.95645
+            ],
+            [
+              38.35785,
+              48.95645
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.89,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Luhans'k",
+        "locality": "Lysychans'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.63491,
+              52.528059999999996
+            ],
+            [
+              39.63491,
+              52.54306
+            ],
+            [
+              39.61991,
+              52.54306
+            ],
+            [
+              39.61991,
+              52.528059999999996
+            ],
+            [
+              39.63491,
+              52.528059999999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 9.37,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.64488,
+              52.53804
+            ],
+            [
+              39.64488,
+              52.55304
+            ],
+            [
+              39.62988,
+              52.55304
+            ],
+            [
+              39.62988,
+              52.53804
+            ],
+            [
+              39.64488,
+              52.53804
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.51,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.57801,
+              52.54921
+            ],
+            [
+              39.57801,
+              52.56421
+            ],
+            [
+              39.56301,
+              52.56421
+            ],
+            [
+              39.56301,
+              52.54921
+            ],
+            [
+              39.57801,
+              52.54921
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 18.71,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               25.42038,
               45.11548
             ],
@@ -3938,6 +4133,123 @@
         "brightness": null,
         "NAME_1": "Krasnodar",
         "locality": "Temryukskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.63314,
+              52.53898
+            ],
+            [
+              39.63314,
+              52.55398
+            ],
+            [
+              39.61814,
+              52.55398
+            ],
+            [
+              39.61814,
+              52.53898
+            ],
+            [
+              39.63314,
+              52.53898
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.93,
+        "acq_date": "2026-12-16",
+        "acq_time": "2229",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.6355,
+              52.53931
+            ],
+            [
+              39.6355,
+              52.55431
+            ],
+            [
+              39.6205,
+              52.55431
+            ],
+            [
+              39.6205,
+              52.53931
+            ],
+            [
+              39.6355,
+              52.53931
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.6,
+        "acq_date": "2026-12-16",
+        "acq_time": "2229",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              36.351910000000004,
+              46.71334
+            ],
+            [
+              36.351910000000004,
+              46.72834
+            ],
+            [
+              36.33691,
+              46.72834
+            ],
+            [
+              36.33691,
+              46.71334
+            ],
+            [
+              36.351910000000004,
+              46.71334
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.88,
+        "acq_date": "2026-12-17",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Prymors'kyi"
       }
     }
   ]

@@ -956,6 +956,101 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          38.34878,
+          48.96318
+        ]
+      },
+      "properties": {
+        "frp": 4.91,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Luhans'k",
+        "locality": "Lysychans'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.35035,
+          48.96395
+        ]
+      },
+      "properties": {
+        "frp": 4.89,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Luhans'k",
+        "locality": "Lysychans'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.62741,
+          52.53556
+        ]
+      },
+      "properties": {
+        "frp": 9.37,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.63738,
+          52.54554
+        ]
+      },
+      "properties": {
+        "frp": 7.51,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.57051,
+          52.55671
+        ]
+      },
+      "properties": {
+        "frp": 18.71,
+        "acq_date": "2026-12-16",
+        "acq_time": "2311",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.41288,
           45.12298
         ]
@@ -1918,6 +2013,63 @@
         "brightness": null,
         "NAME_1": "Krasnodar",
         "locality": "Temryukskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.62564,
+          52.54648
+        ]
+      },
+      "properties": {
+        "frp": 3.93,
+        "acq_date": "2026-12-16",
+        "acq_time": "2229",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.628,
+          52.54681
+        ]
+      },
+      "properties": {
+        "frp": 4.6,
+        "acq_date": "2026-12-16",
+        "acq_time": "2229",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Lipetsk",
+        "locality": "Lipetsk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.34441,
+          46.72084
+        ]
+      },
+      "properties": {
+        "frp": 4.88,
+        "acq_date": "2026-12-17",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Prymors'kyi"
       }
     }
   ]
