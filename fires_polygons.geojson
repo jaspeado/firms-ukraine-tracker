@@ -1334,6 +1334,84 @@
         "coordinates": [
           [
             [
+              31.683130000000002,
+              45.25125
+            ],
+            [
+              31.683130000000002,
+              45.26625
+            ],
+            [
+              31.66813,
+              45.26625
+            ],
+            [
+              31.66813,
+              45.25125
+            ],
+            [
+              31.683130000000002,
+              45.25125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.07,
+        "acq_date": "2026-12-18",
+        "acq_time": "1019",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.68095,
+              45.25206
+            ],
+            [
+              31.68095,
+              45.26706
+            ],
+            [
+              31.66595,
+              45.26706
+            ],
+            [
+              31.66595,
+              45.25206
+            ],
+            [
+              31.68095,
+              45.25206
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.49,
+        "acq_date": "2026-12-18",
+        "acq_time": "1019",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               34.84856,
               49.48604
             ],
@@ -2612,6 +2690,45 @@
         "brightness": null,
         "NAME_1": "Rivne",
         "locality": "Zarichnens'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.68025,
+              45.249
+            ],
+            [
+              31.68025,
+              45.264
+            ],
+            [
+              31.66525,
+              45.264
+            ],
+            [
+              31.66525,
+              45.249
+            ],
+            [
+              31.68025,
+              45.249
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 7.12,
+        "acq_date": "2026-12-18",
+        "acq_time": "1119",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]

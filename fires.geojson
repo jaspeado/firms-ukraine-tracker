@@ -652,6 +652,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.67563,
+          45.25875
+        ]
+      },
+      "properties": {
+        "frp": 7.07,
+        "acq_date": "2026-12-18",
+        "acq_time": "1019",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67345,
+          45.25956
+        ]
+      },
+      "properties": {
+        "frp": 6.49,
+        "acq_date": "2026-12-18",
+        "acq_time": "1019",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           34.84106,
           49.49354
         ]
@@ -1272,6 +1310,25 @@
         "brightness": null,
         "NAME_1": "Rivne",
         "locality": "Zarichnens'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67275,
+          45.2565
+        ]
+      },
+      "properties": {
+        "frp": 7.12,
+        "acq_date": "2026-12-18",
+        "acq_time": "1119",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]
