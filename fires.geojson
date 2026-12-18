@@ -595,6 +595,63 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.67836,
+          44.84013
+        ]
+      },
+      "properties": {
+        "frp": 1.17,
+        "acq_date": "2026-12-18",
+        "acq_time": "34",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.86061,
+          44.77365
+        ]
+      },
+      "properties": {
+        "frp": 0.85,
+        "acq_date": "2026-12-18",
+        "acq_time": "37",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.42092,
+          45.12349
+        ]
+      },
+      "properties": {
+        "frp": 0.79,
+        "acq_date": "2026-12-18",
+        "acq_time": "37",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           34.84106,
           49.49354
         ]
@@ -1082,6 +1139,139 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.30988,
+          44.24052
+        ]
+      },
+      "properties": {
+        "frp": 0.9,
+        "acq_date": "2026-12-17",
+        "acq_time": "2352",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.86221,
+          44.7731
+        ]
+      },
+      "properties": {
+        "frp": 0.62,
+        "acq_date": "2026-12-17",
+        "acq_time": "2352",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67955,
+          44.8404
+        ]
+      },
+      "properties": {
+        "frp": 0.7,
+        "acq_date": "2026-12-17",
+        "acq_time": "2352",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7676,
+          51.85967
+        ]
+      },
+      "properties": {
+        "frp": 2.64,
+        "acq_date": "2026-12-18",
+        "acq_time": "132",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rivne",
+        "locality": "Zarichnens'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.76781,
+          51.86081
+        ]
+      },
+      "properties": {
+        "frp": 3.65,
+        "acq_date": "2026-12-18",
+        "acq_time": "132",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rivne",
+        "locality": "Zarichnens'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.76322,
+          51.86098
+        ]
+      },
+      "properties": {
+        "frp": 2.64,
+        "acq_date": "2026-12-18",
+        "acq_time": "132",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rivne",
+        "locality": "Zarichnens'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.76341,
+          51.86211
+        ]
+      },
+      "properties": {
+        "frp": 3.17,
+        "acq_date": "2026-12-18",
+        "acq_time": "132",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rivne",
+        "locality": "Zarichnens'kyi"
       }
     }
   ]
