@@ -1100,6 +1100,123 @@
         "coordinates": [
           [
             [
+              37.69166,
+              44.9773
+            ],
+            [
+              37.69166,
+              44.9923
+            ],
+            [
+              37.67666,
+              44.9923
+            ],
+            [
+              37.67666,
+              44.9773
+            ],
+            [
+              37.69166,
+              44.9773
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.81,
+        "acq_date": "2026-12-19",
+        "acq_time": "1002",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.68459,
+              44.97967
+            ],
+            [
+              37.68459,
+              44.99467
+            ],
+            [
+              37.66959,
+              44.99467
+            ],
+            [
+              37.66959,
+              44.97967
+            ],
+            [
+              37.68459,
+              44.97967
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 13.25,
+        "acq_date": "2026-12-19",
+        "acq_time": "1002",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.69025,
+              44.98079
+            ],
+            [
+              37.69025,
+              44.99579
+            ],
+            [
+              37.67525,
+              44.99579
+            ],
+            [
+              37.67525,
+              44.98079
+            ],
+            [
+              37.69025,
+              44.98079
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 13.25,
+        "acq_date": "2026-12-19",
+        "acq_time": "1002",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               30.91145,
               45.35076
             ],

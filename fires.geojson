@@ -538,6 +538,63 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.68416,
+          44.9848
+        ]
+      },
+      "properties": {
+        "frp": 5.81,
+        "acq_date": "2026-12-19",
+        "acq_time": "1002",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67709,
+          44.98717
+        ]
+      },
+      "properties": {
+        "frp": 13.25,
+        "acq_date": "2026-12-19",
+        "acq_time": "1002",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.68275,
+          44.98829
+        ]
+      },
+      "properties": {
+        "frp": 13.25,
+        "acq_date": "2026-12-19",
+        "acq_time": "1002",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           30.90395,
           45.35826
         ]
