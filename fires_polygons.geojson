@@ -1217,6 +1217,45 @@
         "coordinates": [
           [
             [
+              31.68205,
+              45.2496
+            ],
+            [
+              31.68205,
+              45.2646
+            ],
+            [
+              31.66705,
+              45.2646
+            ],
+            [
+              31.66705,
+              45.2496
+            ],
+            [
+              31.68205,
+              45.2496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.37,
+        "acq_date": "2026-12-19",
+        "acq_time": "1142",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               30.91145,
               45.35076
             ],
@@ -2612,6 +2651,162 @@
         "brightness": null,
         "NAME_1": "Krasnodar",
         "locality": "Primorsko-Akhtarskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.68909,
+              44.97836
+            ],
+            [
+              37.68909,
+              44.99336
+            ],
+            [
+              37.67409,
+              44.99336
+            ],
+            [
+              37.67409,
+              44.97836
+            ],
+            [
+              37.68909,
+              44.97836
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 10.78,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.68855,
+              44.9826
+            ],
+            [
+              37.68855,
+              44.9976
+            ],
+            [
+              37.67355,
+              44.9976
+            ],
+            [
+              37.67355,
+              44.9826
+            ],
+            [
+              37.68855,
+              44.9826
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 10.78,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.69389,
+              44.98303
+            ],
+            [
+              37.69389,
+              44.99803
+            ],
+            [
+              37.67889,
+              44.99803
+            ],
+            [
+              37.67889,
+              44.98303
+            ],
+            [
+              37.69389,
+              44.98303
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 10.78,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.6801,
+              45.250659999999996
+            ],
+            [
+              31.6801,
+              45.26566
+            ],
+            [
+              31.6651,
+              45.26566
+            ],
+            [
+              31.6651,
+              45.250659999999996
+            ],
+            [
+              31.6801,
+              45.250659999999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.14,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]

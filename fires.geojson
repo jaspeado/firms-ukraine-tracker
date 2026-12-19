@@ -595,6 +595,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.67455,
+          45.2571
+        ]
+      },
+      "properties": {
+        "frp": 5.37,
+        "acq_date": "2026-12-19",
+        "acq_time": "1142",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           30.90395,
           45.35826
         ]
@@ -1272,6 +1291,82 @@
         "brightness": null,
         "NAME_1": "Krasnodar",
         "locality": "Primorsko-Akhtarskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.68159,
+          44.98586
+        ]
+      },
+      "properties": {
+        "frp": 10.78,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.68105,
+          44.9901
+        ]
+      },
+      "properties": {
+        "frp": 10.78,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.68639,
+          44.99053
+        ]
+      },
+      "properties": {
+        "frp": 10.78,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6726,
+          45.25816
+        ]
+      },
+      "properties": {
+        "frp": 5.14,
+        "acq_date": "2026-12-19",
+        "acq_time": "1057",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]
