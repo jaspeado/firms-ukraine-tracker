@@ -652,6 +652,101 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.67439,
+          45.25629
+        ]
+      },
+      "properties": {
+        "frp": 8.86,
+        "acq_date": "2026-12-20",
+        "acq_time": "2337",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90108,
+          45.35563
+        ]
+      },
+      "properties": {
+        "frp": 2.37,
+        "acq_date": "2026-12-20",
+        "acq_time": "2337",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.92958,
+          45.37444
+        ]
+      },
+      "properties": {
+        "frp": 1.98,
+        "acq_date": "2026-12-20",
+        "acq_time": "2337",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.62996,
+          48.51773
+        ]
+      },
+      "properties": {
+        "frp": 1.31,
+        "acq_date": "2026-12-20",
+        "acq_time": "2337",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.631,
+          48.52105
+        ]
+      },
+      "properties": {
+        "frp": 1.31,
+        "acq_date": "2026-12-20",
+        "acq_time": "2337",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           36.34441,
           46.72084
         ]
