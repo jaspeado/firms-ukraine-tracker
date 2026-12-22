@@ -1724,6 +1724,84 @@
         "coordinates": [
           [
             [
+              39.5993,
+              46.84526
+            ],
+            [
+              39.5993,
+              46.860260000000004
+            ],
+            [
+              39.5843,
+              46.860260000000004
+            ],
+            [
+              39.5843,
+              46.84526
+            ],
+            [
+              39.5993,
+              46.84526
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.58,
+        "acq_date": "2026-12-22",
+        "acq_time": "906",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Azovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.52137,
+              48.60827
+            ],
+            [
+              37.52137,
+              48.62327
+            ],
+            [
+              37.50637,
+              48.62327
+            ],
+            [
+              37.50637,
+              48.60827
+            ],
+            [
+              37.52137,
+              48.60827
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.05,
+        "acq_date": "2026-12-22",
+        "acq_time": "1047",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Donets'k",
+        "locality": "Kramators'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               25.775100000000002,
               51.85217
             ],
@@ -3743,6 +3821,84 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.68522,
+              44.98116
+            ],
+            [
+              37.68522,
+              44.99616
+            ],
+            [
+              37.67022,
+              44.99616
+            ],
+            [
+              37.67022,
+              44.98116
+            ],
+            [
+              37.68522,
+              44.98116
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 5.85,
+        "acq_date": "2026-12-22",
+        "acq_time": "1002",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Krymskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              39.59883,
+              46.84677
+            ],
+            [
+              39.59883,
+              46.86177
+            ],
+            [
+              39.58383,
+              46.86177
+            ],
+            [
+              39.58383,
+              46.84677
+            ],
+            [
+              39.59883,
+              46.84677
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 4.7,
+        "acq_date": "2026-12-22",
+        "acq_time": "1002",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Rostov",
+        "locality": "Azovskiy rayon"
       }
     }
   ]
