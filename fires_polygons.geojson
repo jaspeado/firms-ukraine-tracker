@@ -8,45 +8,6 @@
         "coordinates": [
           [
             [
-              26.05815,
-              44.02097
-            ],
-            [
-              26.05815,
-              44.03597
-            ],
-            [
-              26.04315,
-              44.03597
-            ],
-            [
-              26.04315,
-              44.02097
-            ],
-            [
-              26.05815,
-              44.02097
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 18.88,
-        "acq_date": "2026-12-17",
-        "acq_time": "1221",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               37.68586,
               44.83263
             ],
@@ -1763,240 +1724,6 @@
         "coordinates": [
           [
             [
-              36.351910000000004,
-              46.71334
-            ],
-            [
-              36.351910000000004,
-              46.72834
-            ],
-            [
-              36.33691,
-              46.72834
-            ],
-            [
-              36.33691,
-              46.71334
-            ],
-            [
-              36.351910000000004,
-              46.71334
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 4.88,
-        "acq_date": "2026-12-17",
-        "acq_time": "9",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Prymors'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              22.78422,
-              44.31614
-            ],
-            [
-              22.78422,
-              44.33114
-            ],
-            [
-              22.76922,
-              44.33114
-            ],
-            [
-              22.76922,
-              44.31614
-            ],
-            [
-              22.78422,
-              44.31614
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 4.76,
-        "acq_date": "2026-12-17",
-        "acq_time": "1136",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              22.78337,
-              44.31951
-            ],
-            [
-              22.78337,
-              44.33451
-            ],
-            [
-              22.76837,
-              44.33451
-            ],
-            [
-              22.76837,
-              44.31951
-            ],
-            [
-              22.78337,
-              44.31951
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 4.76,
-        "acq_date": "2026-12-17",
-        "acq_time": "1136",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              28.31738,
-              44.233019999999996
-            ],
-            [
-              28.31738,
-              44.24802
-            ],
-            [
-              28.30238,
-              44.24802
-            ],
-            [
-              28.30238,
-              44.233019999999996
-            ],
-            [
-              28.31738,
-              44.233019999999996
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 0.9,
-        "acq_date": "2026-12-17",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              33.86971,
-              44.7656
-            ],
-            [
-              33.86971,
-              44.7806
-            ],
-            [
-              33.85471,
-              44.7806
-            ],
-            [
-              33.85471,
-              44.7656
-            ],
-            [
-              33.86971,
-              44.7656
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 0.62,
-        "acq_date": "2026-12-17",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Crimea",
-        "locality": "Bakhchysarais'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              37.68705,
-              44.8329
-            ],
-            [
-              37.68705,
-              44.8479
-            ],
-            [
-              37.67205,
-              44.8479
-            ],
-            [
-              37.67205,
-              44.8329
-            ],
-            [
-              37.68705,
-              44.8329
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 0.7,
-        "acq_date": "2026-12-17",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Novorossiysk gorsovet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               25.775100000000002,
               51.85217
             ],
@@ -3583,6 +3310,435 @@
         "frp": 4.89,
         "acq_date": "2026-12-21",
         "acq_time": "1201",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.84628,
+              48.54647
+            ],
+            [
+              35.84628,
+              48.56147
+            ],
+            [
+              35.83128,
+              48.56147
+            ],
+            [
+              35.83128,
+              48.54647
+            ],
+            [
+              35.84628,
+              48.54647
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.29,
+        "acq_date": "2026-12-21",
+        "acq_time": "2235",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Pavlograd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.84281,
+              48.55038
+            ],
+            [
+              35.84281,
+              48.56538
+            ],
+            [
+              35.82781,
+              48.56538
+            ],
+            [
+              35.82781,
+              48.55038
+            ],
+            [
+              35.84281,
+              48.55038
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.31,
+        "acq_date": "2026-12-21",
+        "acq_time": "2235",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Pavlograd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.16222,
+              47.86694
+            ],
+            [
+              35.16222,
+              47.88194
+            ],
+            [
+              35.14722,
+              47.88194
+            ],
+            [
+              35.14722,
+              47.86694
+            ],
+            [
+              35.16222,
+              47.86694
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.51,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.16368,
+              47.86916
+            ],
+            [
+              35.16368,
+              47.88416
+            ],
+            [
+              35.14868,
+              47.88416
+            ],
+            [
+              35.14868,
+              47.86916
+            ],
+            [
+              35.16368,
+              47.86916
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.62,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              35.16403,
+              47.87062
+            ],
+            [
+              35.16403,
+              47.88562
+            ],
+            [
+              35.149029999999996,
+              47.88562
+            ],
+            [
+              35.149029999999996,
+              47.87062
+            ],
+            [
+              35.16403,
+              47.87062
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.47,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.63845,
+              48.46513
+            ],
+            [
+              34.63845,
+              48.48013
+            ],
+            [
+              34.62345,
+              48.48013
+            ],
+            [
+              34.62345,
+              48.46513
+            ],
+            [
+              34.63845,
+              48.46513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.94,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.653710000000004,
+              48.52493
+            ],
+            [
+              34.653710000000004,
+              48.53993
+            ],
+            [
+              34.63871,
+              48.53993
+            ],
+            [
+              34.63871,
+              48.52493
+            ],
+            [
+              34.653710000000004,
+              48.52493
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.84,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.86626,
+              44.76735
+            ],
+            [
+              33.86626,
+              44.78235
+            ],
+            [
+              33.851259999999996,
+              44.78235
+            ],
+            [
+              33.851259999999996,
+              44.76735
+            ],
+            [
+              33.86626,
+              44.76735
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.77,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.6823,
+              45.25219
+            ],
+            [
+              31.6823,
+              45.26719
+            ],
+            [
+              31.6673,
+              45.26719
+            ],
+            [
+              31.6673,
+              45.25219
+            ],
+            [
+              31.6823,
+              45.25219
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.51,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.91002,
+              45.34816
+            ],
+            [
+              30.91002,
+              45.36316
+            ],
+            [
+              30.89502,
+              45.36316
+            ],
+            [
+              30.89502,
+              45.34816
+            ],
+            [
+              30.91002,
+              45.34816
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.51,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.93484,
+              45.36886
+            ],
+            [
+              30.93484,
+              45.38386
+            ],
+            [
+              30.91984,
+              45.38386
+            ],
+            [
+              30.91984,
+              45.36886
+            ],
+            [
+              30.93484,
+              45.36886
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.21,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
         "satellite": "N20",
         "brightness": null,
         "NAME_1": "",

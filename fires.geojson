@@ -6,25 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          26.05065,
-          44.02847
-        ]
-      },
-      "properties": {
-        "frp": 18.88,
-        "acq_date": "2026-12-17",
-        "acq_time": "1221",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           37.67836,
           44.84013
         ]
@@ -861,120 +842,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          36.34441,
-          46.72084
-        ]
-      },
-      "properties": {
-        "frp": 4.88,
-        "acq_date": "2026-12-17",
-        "acq_time": "9",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Prymors'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.77672,
-          44.32364
-        ]
-      },
-      "properties": {
-        "frp": 4.76,
-        "acq_date": "2026-12-17",
-        "acq_time": "1136",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          22.77587,
-          44.32701
-        ]
-      },
-      "properties": {
-        "frp": 4.76,
-        "acq_date": "2026-12-17",
-        "acq_time": "1136",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          28.30988,
-          44.24052
-        ]
-      },
-      "properties": {
-        "frp": 0.9,
-        "acq_date": "2026-12-17",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.86221,
-          44.7731
-        ]
-      },
-      "properties": {
-        "frp": 0.62,
-        "acq_date": "2026-12-17",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Crimea",
-        "locality": "Bakhchysarais'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.67955,
-          44.8404
-        ]
-      },
-      "properties": {
-        "frp": 0.7,
-        "acq_date": "2026-12-17",
-        "acq_time": "2352",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Novorossiysk gorsovet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           25.7676,
           51.85967
         ]
@@ -1743,6 +1610,215 @@
         "frp": 4.89,
         "acq_date": "2026-12-21",
         "acq_time": "1201",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.83878,
+          48.55397
+        ]
+      },
+      "properties": {
+        "frp": 1.29,
+        "acq_date": "2026-12-21",
+        "acq_time": "2235",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Pavlograd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.83531,
+          48.55788
+        ]
+      },
+      "properties": {
+        "frp": 1.31,
+        "acq_date": "2026-12-21",
+        "acq_time": "2235",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Pavlograd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.15472,
+          47.87444
+        ]
+      },
+      "properties": {
+        "frp": 1.51,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.15618,
+          47.87666
+        ]
+      },
+      "properties": {
+        "frp": 2.62,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.15653,
+          47.87812
+        ]
+      },
+      "properties": {
+        "frp": 1.47,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Zaporizhia",
+        "locality": "Zaporiz'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.63095,
+          48.47263
+        ]
+      },
+      "properties": {
+        "frp": 0.94,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Dniprodzerzhyns'ka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.64621,
+          48.53243
+        ]
+      },
+      "properties": {
+        "frp": 1.84,
+        "acq_date": "2026-12-22",
+        "acq_time": "15",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Dnipropetrovs'k",
+        "locality": "Petrykivs'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.85876,
+          44.77485
+        ]
+      },
+      "properties": {
+        "frp": 0.77,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.6748,
+          45.25969
+        ]
+      },
+      "properties": {
+        "frp": 0.51,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90252,
+          45.35566
+        ]
+      },
+      "properties": {
+        "frp": 1.51,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.92734,
+          45.37636
+        ]
+      },
+      "properties": {
+        "frp": 0.21,
+        "acq_date": "2026-12-22",
+        "acq_time": "17",
         "satellite": "N20",
         "brightness": null,
         "NAME_1": "",
