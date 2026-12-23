@@ -6,177 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.67836,
-          44.84013
-        ]
-      },
-      "properties": {
-        "frp": 1.17,
-        "acq_date": "2026-12-18",
-        "acq_time": "34",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Novorossiysk gorsovet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.86061,
-          44.77365
-        ]
-      },
-      "properties": {
-        "frp": 0.85,
-        "acq_date": "2026-12-18",
-        "acq_time": "37",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Crimea",
-        "locality": "Bakhchysarais'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.42092,
-          45.12349
-        ]
-      },
-      "properties": {
-        "frp": 0.79,
-        "acq_date": "2026-12-18",
-        "acq_time": "37",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.67563,
-          45.25875
-        ]
-      },
-      "properties": {
-        "frp": 7.07,
-        "acq_date": "2026-12-18",
-        "acq_time": "1019",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.67345,
-          45.25956
-        ]
-      },
-      "properties": {
-        "frp": 6.49,
-        "acq_date": "2026-12-18",
-        "acq_time": "1019",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          36.44662,
-          47.1123
-        ]
-      },
-      "properties": {
-        "frp": 9.55,
-        "acq_date": "2026-12-18",
-        "acq_time": "2233",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Chernihivs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.60289,
-          44.84798
-        ]
-      },
-      "properties": {
-        "frp": 1.72,
-        "acq_date": "2026-12-18",
-        "acq_time": "2235",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Severskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.60808,
-          44.85833
-        ]
-      },
-      "properties": {
-        "frp": 3.66,
-        "acq_date": "2026-12-18",
-        "acq_time": "2235",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Severskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.60353,
-          44.85855
-        ]
-      },
-      "properties": {
-        "frp": 3.66,
-        "acq_date": "2026-12-18",
-        "acq_time": "2235",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Severskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           33.85919,
           44.77287
         ]
@@ -880,148 +709,15 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25.7676,
-          51.85967
+          37.42379,
+          44.82496
         ]
       },
       "properties": {
-        "frp": 2.64,
-        "acq_date": "2026-12-18",
-        "acq_time": "132",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Rivne",
-        "locality": "Zarichnens'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.76781,
-          51.86081
-        ]
-      },
-      "properties": {
-        "frp": 3.65,
-        "acq_date": "2026-12-18",
-        "acq_time": "132",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Rivne",
-        "locality": "Zarichnens'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.76322,
-          51.86098
-        ]
-      },
-      "properties": {
-        "frp": 2.64,
-        "acq_date": "2026-12-18",
-        "acq_time": "132",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Rivne",
-        "locality": "Zarichnens'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          25.76341,
-          51.86211
-        ]
-      },
-      "properties": {
-        "frp": 3.17,
-        "acq_date": "2026-12-18",
-        "acq_time": "132",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Rivne",
-        "locality": "Zarichnens'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.67275,
-          45.2565
-        ]
-      },
-      "properties": {
-        "frp": 7.12,
-        "acq_date": "2026-12-18",
-        "acq_time": "1119",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          36.44889,
-          47.11422
-        ]
-      },
-      "properties": {
-        "frp": 6.43,
-        "acq_date": "2026-12-18",
-        "acq_time": "2333",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Zaporizhia",
-        "locality": "Chernihivs'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          33.85809,
-          44.77456
-        ]
-      },
-      "properties": {
-        "frp": 0.89,
-        "acq_date": "2026-12-18",
-        "acq_time": "2335",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Crimea",
-        "locality": "Bakhchysarais'kyi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          37.67597,
-          44.83984
-        ]
-      },
-      "properties": {
-        "frp": 0.79,
-        "acq_date": "2026-12-18",
-        "acq_time": "2335",
-        "satellite": "N20",
+        "frp": 1.03,
+        "acq_date": "2026-12-22",
+        "acq_time": "2301",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "Krasnodar",
         "locality": "Novorossiysk gorsovet"
@@ -1032,75 +728,18 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          38.60641,
-          44.86047
+          37.67856,
+          44.83864
         ]
       },
       "properties": {
-        "frp": 1.21,
-        "acq_date": "2026-12-18",
-        "acq_time": "2335",
-        "satellite": "N20",
+        "frp": 0.71,
+        "acq_date": "2026-12-22",
+        "acq_time": "2301",
+        "satellite": "N21",
         "brightness": null,
         "NAME_1": "Krasnodar",
-        "locality": "Severskiy rayon"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.67053,
-          45.25768
-        ]
-      },
-      "properties": {
-        "frp": 3.86,
-        "acq_date": "2026-12-18",
-        "acq_time": "2335",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.67212,
-          45.25832
-        ]
-      },
-      "properties": {
-        "frp": 3.69,
-        "acq_date": "2026-12-18",
-        "acq_time": "2335",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          38.25158,
-          46.05446
-        ]
-      },
-      "properties": {
-        "frp": 1.5,
-        "acq_date": "2026-12-18",
-        "acq_time": "2335",
-        "satellite": "N20",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Primorsko-Akhtarskiy rayon"
+        "locality": "Novorossiysk gorsovet"
       }
     },
     {
@@ -1899,6 +1538,101 @@
         "brightness": null,
         "NAME_1": "Rostov",
         "locality": "Azovskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.65326,
+          44.19308
+        ]
+      },
+      "properties": {
+        "frp": 3.34,
+        "acq_date": "2026-12-22",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.30944,
+          44.24062
+        ]
+      },
+      "properties": {
+        "frp": 1.03,
+        "acq_date": "2026-12-22",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67901,
+          44.83967
+        ]
+      },
+      "properties": {
+        "frp": 1.25,
+        "acq_date": "2026-12-22",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.11442,
+          44.88405
+        ]
+      },
+      "properties": {
+        "frp": 1.6,
+        "acq_date": "2026-12-22",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Abinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.41426,
+          45.12264
+        ]
+      },
+      "properties": {
+        "frp": 0.97,
+        "acq_date": "2026-12-22",
+        "acq_time": "2358",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     }
   ]
