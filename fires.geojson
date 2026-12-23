@@ -747,6 +747,44 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          25.41805,
+          45.12156
+        ]
+      },
+      "properties": {
+        "frp": 1.71,
+        "acq_date": "2026-12-23",
+        "acq_time": "41",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.90534,
+          45.3536
+        ]
+      },
+      "properties": {
+        "frp": 2.11,
+        "acq_date": "2026-12-23",
+        "acq_time": "43",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.68159,
           44.98586
         ]

@@ -1529,6 +1529,84 @@
         "coordinates": [
           [
             [
+              25.42555,
+              45.11406
+            ],
+            [
+              25.42555,
+              45.12906
+            ],
+            [
+              25.41055,
+              45.12906
+            ],
+            [
+              25.41055,
+              45.11406
+            ],
+            [
+              25.42555,
+              45.11406
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.71,
+        "acq_date": "2026-12-23",
+        "acq_time": "41",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.91284,
+              45.3461
+            ],
+            [
+              30.91284,
+              45.3611
+            ],
+            [
+              30.89784,
+              45.3611
+            ],
+            [
+              30.89784,
+              45.3461
+            ],
+            [
+              30.91284,
+              45.3461
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.11,
+        "acq_date": "2026-12-23",
+        "acq_time": "43",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               37.68909,
               44.97836
             ],
