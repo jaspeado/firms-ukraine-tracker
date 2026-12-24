@@ -2301,6 +2301,45 @@
         "NAME_1": "",
         "locality": ""
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              33.86741,
+              44.76556
+            ],
+            [
+              33.86741,
+              44.78056
+            ],
+            [
+              33.85241,
+              44.78056
+            ],
+            [
+              33.85241,
+              44.76556
+            ],
+            [
+              33.86741,
+              44.76556
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.89,
+        "acq_date": "2026-12-23",
+        "acq_time": "2339",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
     }
   ]
 }

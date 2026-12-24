@@ -1121,6 +1121,25 @@
         "NAME_1": "",
         "locality": ""
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.85991,
+          44.77306
+        ]
+      },
+      "properties": {
+        "frp": 0.89,
+        "acq_date": "2026-12-23",
+        "acq_time": "2339",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
     }
   ]
 }
