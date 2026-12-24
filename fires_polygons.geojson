@@ -866,6 +866,45 @@
         "coordinates": [
           [
             [
+              37.61213,
+              44.80244
+            ],
+            [
+              37.61213,
+              44.81744
+            ],
+            [
+              37.59713,
+              44.81744
+            ],
+            [
+              37.59713,
+              44.80244
+            ],
+            [
+              37.61213,
+              44.80244
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.88,
+        "acq_date": "2026-12-24",
+        "acq_time": "1008",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               22.11069,
               44.07476
             ],

@@ -424,6 +424,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.60463,
+          44.80994
+        ]
+      },
+      "properties": {
+        "frp": 3.88,
+        "acq_date": "2026-12-24",
+        "acq_time": "1008",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           22.10319,
           44.08226
         ]
