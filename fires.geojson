@@ -272,6 +272,158 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          33.86091,
+          44.77315
+        ]
+      },
+      "properties": {
+        "frp": 1.38,
+        "acq_date": "2026-12-25",
+        "acq_time": "5",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Bakhchysarais'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.42027,
+          45.12305
+        ]
+      },
+      "properties": {
+        "frp": 0.75,
+        "acq_date": "2026-12-25",
+        "acq_time": "5",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67373,
+          45.25526
+        ]
+      },
+      "properties": {
+        "frp": 4.37,
+        "acq_date": "2026-12-25",
+        "acq_time": "5",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67494,
+          45.25859
+        ]
+      },
+      "properties": {
+        "frp": 4.37,
+        "acq_date": "2026-12-25",
+        "acq_time": "5",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.2926,
+          44.8688
+        ]
+      },
+      "properties": {
+        "frp": 9.97,
+        "acq_date": "2026-12-25",
+        "acq_time": "1127",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.29198,
+          44.87455
+        ]
+      },
+      "properties": {
+        "frp": 9.97,
+        "acq_date": "2026-12-25",
+        "acq_time": "1127",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.29724,
+          44.8747
+        ]
+      },
+      "properties": {
+        "frp": 9.97,
+        "acq_date": "2026-12-25",
+        "acq_time": "1127",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.83646,
+          44.51149
+        ]
+      },
+      "properties": {
+        "frp": 3.91,
+        "acq_date": "2026-12-25",
+        "acq_time": "1129",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.67974,
           44.8416
         ]
@@ -778,6 +930,139 @@
         "brightness": null,
         "NAME_1": "Crimea",
         "locality": "Bakhchysarais'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.15417,
+          51.28671
+        ]
+      },
+      "properties": {
+        "frp": 0.2,
+        "acq_date": "2026-12-25",
+        "acq_time": "100",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Volyn",
+        "locality": "Kovel's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.29045,
+          44.87053
+        ]
+      },
+      "properties": {
+        "frp": 8.08,
+        "acq_date": "2026-12-25",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.29533,
+          44.87122
+        ]
+      },
+      "properties": {
+        "frp": 8.08,
+        "acq_date": "2026-12-25",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.28953,
+          44.87383
+        ]
+      },
+      "properties": {
+        "frp": 8.08,
+        "acq_date": "2026-12-25",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.29441,
+          44.87452
+        ]
+      },
+      "properties": {
+        "frp": 8.08,
+        "acq_date": "2026-12-25",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.29928,
+          44.8752
+        ]
+      },
+      "properties": {
+        "frp": 1.87,
+        "acq_date": "2026-12-25",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.29348,
+          44.87782
+        ]
+      },
+      "properties": {
+        "frp": 3.78,
+        "acq_date": "2026-12-25",
+        "acq_time": "1047",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Crimea",
+        "locality": "Simferopol's'kyi"
       }
     }
   ]
