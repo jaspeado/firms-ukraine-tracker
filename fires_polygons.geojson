@@ -1638,6 +1638,45 @@
         "NAME_1": "Crimea",
         "locality": "Simferopol's'kyi"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.55412,
+              44.39739
+            ],
+            [
+              22.55412,
+              44.41239
+            ],
+            [
+              22.53912,
+              44.41239
+            ],
+            [
+              22.53912,
+              44.39739
+            ],
+            [
+              22.55412,
+              44.39739
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.88,
+        "acq_date": "2026-12-26",
+        "acq_time": "1208",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
     }
   ]
 }
