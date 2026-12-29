@@ -380,6 +380,25 @@
         "NAME_1": "Odessa",
         "locality": "Kiliis'kyi"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.41433,
+          45.12304
+        ]
+      },
+      "properties": {
+        "frp": 1.41,
+        "acq_date": "2026-12-29",
+        "acq_time": "126",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
     }
   ]
 }
