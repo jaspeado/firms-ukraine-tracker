@@ -8,45 +8,6 @@
         "coordinates": [
           [
             [
-              37.61213,
-              44.80244
-            ],
-            [
-              37.61213,
-              44.81744
-            ],
-            [
-              37.59713,
-              44.81744
-            ],
-            [
-              37.59713,
-              44.80244
-            ],
-            [
-              37.61213,
-              44.80244
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 3.88,
-        "acq_date": "2026-12-24",
-        "acq_time": "1008",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Novorossiysk gorsovet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               33.86841,
               44.76565
             ],
@@ -437,6 +398,45 @@
         "coordinates": [
           [
             [
+              29.520030000000002,
+              45.45658
+            ],
+            [
+              29.520030000000002,
+              45.47158
+            ],
+            [
+              29.50503,
+              45.47158
+            ],
+            [
+              29.50503,
+              45.45658
+            ],
+            [
+              29.520030000000002,
+              45.45658
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.23,
+        "acq_date": "2026-12-29",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Odessa",
+        "locality": "Kiliis'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               25.16167,
               51.27921
             ],
@@ -740,6 +740,45 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.51482,
+              45.4554
+            ],
+            [
+              29.51482,
+              45.4704
+            ],
+            [
+              29.49982,
+              45.4704
+            ],
+            [
+              29.49982,
+              45.4554
+            ],
+            [
+              29.51482,
+              45.4554
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.66,
+        "acq_date": "2026-12-28",
+        "acq_time": "2345",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Odessa",
+        "locality": "Kiliis'kyi"
       }
     }
   ]

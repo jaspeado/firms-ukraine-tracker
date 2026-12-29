@@ -6,25 +6,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          37.60463,
-          44.80994
-        ]
-      },
-      "properties": {
-        "frp": 3.88,
-        "acq_date": "2026-12-24",
-        "acq_time": "1008",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "Krasnodar",
-        "locality": "Novorossiysk gorsovet"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           33.86091,
           44.77315
         ]
@@ -215,6 +196,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          29.51253,
+          45.46408
+        ]
+      },
+      "properties": {
+        "frp": 2.23,
+        "acq_date": "2026-12-29",
+        "acq_time": "28",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Odessa",
+        "locality": "Kiliis'kyi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.15417,
           51.28671
         ]
@@ -360,6 +360,25 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.50732,
+          45.4629
+        ]
+      },
+      "properties": {
+        "frp": 1.66,
+        "acq_date": "2026-12-28",
+        "acq_time": "2345",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Odessa",
+        "locality": "Kiliis'kyi"
       }
     }
   ]
