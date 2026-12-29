@@ -215,6 +215,196 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.65351,
+          44.43631
+        ]
+      },
+      "properties": {
+        "frp": 16.74,
+        "acq_date": "2026-12-29",
+        "acq_time": "1015",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.54651,
+          44.54056
+        ]
+      },
+      "properties": {
+        "frp": 3.28,
+        "acq_date": "2026-12-29",
+        "acq_time": "1015",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67433,
+          45.25946
+        ]
+      },
+      "properties": {
+        "frp": 9.69,
+        "acq_date": "2026-12-29",
+        "acq_time": "1015",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6833,
+          44.43182
+        ]
+      },
+      "properties": {
+        "frp": 10.03,
+        "acq_date": "2026-12-29",
+        "acq_time": "1153",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.67664,
+          44.43575
+        ]
+      },
+      "properties": {
+        "frp": 10.03,
+        "acq_date": "2026-12-29",
+        "acq_time": "1153",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.68027,
+          44.44034
+        ]
+      },
+      "properties": {
+        "frp": 4.73,
+        "acq_date": "2026-12-29",
+        "acq_time": "1153",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.68196,
+          44.44062
+        ]
+      },
+      "properties": {
+        "frp": 6.28,
+        "acq_date": "2026-12-29",
+        "acq_time": "1153",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.68626,
+          44.44078
+        ]
+      },
+      "properties": {
+        "frp": 4.73,
+        "acq_date": "2026-12-29",
+        "acq_time": "1153",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.68729,
+          44.54736
+        ]
+      },
+      "properties": {
+        "frp": 7.62,
+        "acq_date": "2026-12-29",
+        "acq_time": "1153",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.68856,
+          44.54783
+        ]
+      },
+      "properties": {
+        "frp": 4.16,
+        "acq_date": "2026-12-29",
+        "acq_time": "1153",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           25.15417,
           51.28671
         ]
@@ -394,6 +584,82 @@
         "frp": 1.41,
         "acq_date": "2026-12-29",
         "acq_time": "126",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.68031,
+          44.43782
+        ]
+      },
+      "properties": {
+        "frp": 11.98,
+        "acq_date": "2026-12-29",
+        "acq_time": "1112",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.67903,
+          44.44128
+        ]
+      },
+      "properties": {
+        "frp": 11.98,
+        "acq_date": "2026-12-29",
+        "acq_time": "1112",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.82608,
+          44.56121
+        ]
+      },
+      "properties": {
+        "frp": 5.88,
+        "acq_date": "2026-12-29",
+        "acq_time": "1112",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.74828,
+          44.59092
+        ]
+      },
+      "properties": {
+        "frp": 3.78,
+        "acq_date": "2026-12-29",
+        "acq_time": "1112",
         "satellite": "N20",
         "brightness": null,
         "NAME_1": "",
