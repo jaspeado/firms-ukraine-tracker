@@ -554,6 +554,45 @@
         "coordinates": [
           [
             [
+              30.90923,
+              45.34924
+            ],
+            [
+              30.90923,
+              45.36424
+            ],
+            [
+              30.89423,
+              45.36424
+            ],
+            [
+              30.89423,
+              45.34924
+            ],
+            [
+              30.90923,
+              45.34924
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.55,
+        "acq_date": "2026-12-30",
+        "acq_time": "1136",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               22.55412,
               44.39739
             ],
@@ -892,6 +931,84 @@
         "frp": 3.49,
         "acq_date": "2026-12-29",
         "acq_time": "2328",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.67908,
+              45.25036
+            ],
+            [
+              31.67908,
+              45.26536
+            ],
+            [
+              31.66408,
+              45.26536
+            ],
+            [
+              31.66408,
+              45.25036
+            ],
+            [
+              31.67908,
+              45.25036
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 3.2,
+        "acq_date": "2026-12-30",
+        "acq_time": "1051",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.90936,
+              45.34848
+            ],
+            [
+              30.90936,
+              45.36348
+            ],
+            [
+              30.89436,
+              45.36348
+            ],
+            [
+              30.89436,
+              45.34848
+            ],
+            [
+              30.90936,
+              45.34848
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.45,
+        "acq_date": "2026-12-30",
+        "acq_time": "1051",
         "satellite": "N20",
         "brightness": null,
         "NAME_1": "",
