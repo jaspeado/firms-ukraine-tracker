@@ -8,84 +8,6 @@
         "coordinates": [
           [
             [
-              25.42336,
-              45.112429999999996
-            ],
-            [
-              25.42336,
-              45.12743
-            ],
-            [
-              25.40836,
-              45.12743
-            ],
-            [
-              25.40836,
-              45.112429999999996
-            ],
-            [
-              25.42336,
-              45.112429999999996
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 1.38,
-        "acq_date": "2026-12-26",
-        "acq_time": "126",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              22.87531,
-              45.94756
-            ],
-            [
-              22.87531,
-              45.96256
-            ],
-            [
-              22.86031,
-              45.96256
-            ],
-            [
-              22.86031,
-              45.94756
-            ],
-            [
-              22.87531,
-              45.94756
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 1.45,
-        "acq_date": "2026-12-26",
-        "acq_time": "126",
-        "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
               29.520030000000002,
               45.45658
             ],
@@ -581,45 +503,6 @@
         "acq_date": "2026-12-30",
         "acq_time": "1136",
         "satellite": "N21",
-        "brightness": null,
-        "NAME_1": "",
-        "locality": ""
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              22.55412,
-              44.39739
-            ],
-            [
-              22.55412,
-              44.41239
-            ],
-            [
-              22.53912,
-              44.41239
-            ],
-            [
-              22.53912,
-              44.39739
-            ],
-            [
-              22.55412,
-              44.39739
-            ]
-          ]
-        ]
-      },
-      "properties": {
-        "frp": 6.88,
-        "acq_date": "2026-12-26",
-        "acq_time": "1208",
-        "satellite": "N20",
         "brightness": null,
         "NAME_1": "",
         "locality": ""
