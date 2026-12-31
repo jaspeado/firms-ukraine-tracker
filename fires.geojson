@@ -462,6 +462,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          31.67328,
+          45.25908
+        ]
+      },
+      "properties": {
+        "frp": 8.82,
+        "acq_date": "2026-12-31",
+        "acq_time": "1117",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           29.50732,
           45.4629
         ]
@@ -778,6 +797,44 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.67237,
+          45.25864
+        ]
+      },
+      "properties": {
+        "frp": 6.09,
+        "acq_date": "2026-12-31",
+        "acq_time": "1034",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.16767,
+          49.72029
+        ]
+      },
+      "properties": {
+        "frp": 1.42,
+        "acq_date": "2026-12-31",
+        "acq_time": "1034",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Poltava",
+        "locality": "Reshetylivs'kyi"
       }
     }
   ]

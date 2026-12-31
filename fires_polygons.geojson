@@ -944,6 +944,45 @@
         "coordinates": [
           [
             [
+              31.68078,
+              45.25158
+            ],
+            [
+              31.68078,
+              45.26658
+            ],
+            [
+              31.665779999999998,
+              45.26658
+            ],
+            [
+              31.665779999999998,
+              45.25158
+            ],
+            [
+              31.68078,
+              45.25158
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 8.82,
+        "acq_date": "2026-12-31",
+        "acq_time": "1117",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
               29.51482,
               45.4554
             ],
@@ -1598,6 +1637,84 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.67987,
+              45.25114
+            ],
+            [
+              31.67987,
+              45.26614
+            ],
+            [
+              31.66487,
+              45.26614
+            ],
+            [
+              31.66487,
+              45.25114
+            ],
+            [
+              31.67987,
+              45.25114
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 6.09,
+        "acq_date": "2026-12-31",
+        "acq_time": "1034",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              34.17517,
+              49.71279
+            ],
+            [
+              34.17517,
+              49.72779
+            ],
+            [
+              34.16017,
+              49.72779
+            ],
+            [
+              34.16017,
+              49.71279
+            ],
+            [
+              34.17517,
+              49.71279
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.42,
+        "acq_date": "2026-12-31",
+        "acq_time": "1034",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Poltava",
+        "locality": "Reshetylivs'kyi"
       }
     }
   ]
