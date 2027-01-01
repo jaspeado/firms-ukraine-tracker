@@ -1872,6 +1872,162 @@
         "NAME_1": "Poltava",
         "locality": "Reshetylivs'kyi"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.68418,
+              44.83306
+            ],
+            [
+              37.68418,
+              44.848060000000004
+            ],
+            [
+              37.66918,
+              44.848060000000004
+            ],
+            [
+              37.66918,
+              44.83306
+            ],
+            [
+              37.68418,
+              44.83306
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.22,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.687400000000004,
+              44.83382
+            ],
+            [
+              37.687400000000004,
+              44.84882
+            ],
+            [
+              37.6724,
+              44.84882
+            ],
+            [
+              37.6724,
+              44.83382
+            ],
+            [
+              37.687400000000004,
+              44.83382
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.82,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.12343,
+              44.87944
+            ],
+            [
+              38.12343,
+              44.89444
+            ],
+            [
+              38.10843,
+              44.89444
+            ],
+            [
+              38.10843,
+              44.87944
+            ],
+            [
+              38.12343,
+              44.87944
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.61,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Abinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.42348,
+              45.11502
+            ],
+            [
+              25.42348,
+              45.13002
+            ],
+            [
+              25.40848,
+              45.13002
+            ],
+            [
+              25.40848,
+              45.11502
+            ],
+            [
+              25.42348,
+              45.11502
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.87,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
     }
   ]
 }

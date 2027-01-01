@@ -912,6 +912,82 @@
         "NAME_1": "Poltava",
         "locality": "Reshetylivs'kyi"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67668,
+          44.84056
+        ]
+      },
+      "properties": {
+        "frp": 1.22,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.6799,
+          44.84132
+        ]
+      },
+      "properties": {
+        "frp": 0.82,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.11593,
+          44.88694
+        ]
+      },
+      "properties": {
+        "frp": 0.61,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Abinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.41598,
+          45.12252
+        ]
+      },
+      "properties": {
+        "frp": 0.87,
+        "acq_date": "2027-01-01",
+        "acq_time": "30",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
+      }
     }
   ]
 }
