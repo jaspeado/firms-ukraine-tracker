@@ -1139,36 +1139,153 @@
         "coordinates": [
           [
             [
-              29.51482,
-              45.4554
+              29.99937,
+              52.83701
             ],
             [
-              29.51482,
-              45.4704
+              29.99937,
+              52.85201
             ],
             [
-              29.49982,
-              45.4704
+              29.98437,
+              52.85201
             ],
             [
-              29.49982,
-              45.4554
+              29.98437,
+              52.83701
             ],
             [
-              29.51482,
-              45.4554
+              29.99937,
+              52.83701
             ]
           ]
         ]
       },
       "properties": {
-        "frp": 1.66,
-        "acq_date": "2026-12-28",
-        "acq_time": "2345",
-        "satellite": "N20",
+        "frp": 2.1,
+        "acq_date": "2027-01-02",
+        "acq_time": "52",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Odessa",
-        "locality": "Kiliis'kyi"
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              30.001170000000002,
+              52.83805
+            ],
+            [
+              30.001170000000002,
+              52.85305
+            ],
+            [
+              29.98617,
+              52.85305
+            ],
+            [
+              29.98617,
+              52.83805
+            ],
+            [
+              30.001170000000002,
+              52.83805
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.6,
+        "acq_date": "2027-01-02",
+        "acq_time": "52",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.99489,
+              52.83962
+            ],
+            [
+              29.99489,
+              52.85462
+            ],
+            [
+              29.97989,
+              52.85462
+            ],
+            [
+              29.97989,
+              52.83962
+            ],
+            [
+              29.99489,
+              52.83962
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.73,
+        "acq_date": "2027-01-02",
+        "acq_time": "52",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.42818,
+              45.11541
+            ],
+            [
+              25.42818,
+              45.13041
+            ],
+            [
+              25.41318,
+              45.13041
+            ],
+            [
+              25.41318,
+              45.11541
+            ],
+            [
+              25.42818,
+              45.11541
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.3,
+        "acq_date": "2027-01-02",
+        "acq_time": "54",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     },
     {
@@ -2027,6 +2144,162 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              37.68458,
+              44.82986
+            ],
+            [
+              37.68458,
+              44.84486
+            ],
+            [
+              37.669579999999996,
+              44.84486
+            ],
+            [
+              37.669579999999996,
+              44.82986
+            ],
+            [
+              37.68458,
+              44.82986
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.31,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              38.12243,
+              44.87854
+            ],
+            [
+              38.12243,
+              44.89354
+            ],
+            [
+              38.10743,
+              44.89354
+            ],
+            [
+              38.10743,
+              44.87854
+            ],
+            [
+              38.12243,
+              44.87854
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.66,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Abinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.34576,
+              51.88515
+            ],
+            [
+              29.34576,
+              51.900150000000004
+            ],
+            [
+              29.330759999999998,
+              51.900150000000004
+            ],
+            [
+              29.330759999999998,
+              51.88515
+            ],
+            [
+              29.34576,
+              51.88515
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 0.83,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "Mazyr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.99891,
+              52.83942
+            ],
+            [
+              29.99891,
+              52.85442
+            ],
+            [
+              29.983909999999998,
+              52.85442
+            ],
+            [
+              29.983909999999998,
+              52.83942
+            ],
+            [
+              29.99891,
+              52.83942
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 1.39,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
       }
     }
   ]

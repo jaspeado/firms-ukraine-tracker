@@ -557,18 +557,75 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          29.50732,
-          45.4629
+          29.99187,
+          52.84451
         ]
       },
       "properties": {
-        "frp": 1.66,
-        "acq_date": "2026-12-28",
-        "acq_time": "2345",
-        "satellite": "N20",
+        "frp": 2.1,
+        "acq_date": "2027-01-02",
+        "acq_time": "52",
+        "satellite": "N21",
         "brightness": null,
-        "NAME_1": "Odessa",
-        "locality": "Kiliis'kyi"
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.99367,
+          52.84555
+        ]
+      },
+      "properties": {
+        "frp": 1.6,
+        "acq_date": "2027-01-02",
+        "acq_time": "52",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.98739,
+          52.84712
+        ]
+      },
+      "properties": {
+        "frp": 1.73,
+        "acq_date": "2027-01-02",
+        "acq_time": "52",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.42068,
+          45.12291
+        ]
+      },
+      "properties": {
+        "frp": 1.3,
+        "acq_date": "2027-01-02",
+        "acq_time": "54",
+        "satellite": "N21",
+        "brightness": null,
+        "NAME_1": "",
+        "locality": ""
       }
     },
     {
@@ -987,6 +1044,82 @@
         "brightness": null,
         "NAME_1": "",
         "locality": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.67708,
+          44.83736
+        ]
+      },
+      "properties": {
+        "frp": 1.31,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Novorossiysk gorsovet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.11493,
+          44.88604
+        ]
+      },
+      "properties": {
+        "frp": 1.66,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Krasnodar",
+        "locality": "Abinskiy rayon"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.33826,
+          51.89265
+        ]
+      },
+      "properties": {
+        "frp": 0.83,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "Mazyr"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.99141,
+          52.84692
+        ]
+      },
+      "properties": {
+        "frp": 1.39,
+        "acq_date": "2027-01-02",
+        "acq_time": "9",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
       }
     }
   ]
