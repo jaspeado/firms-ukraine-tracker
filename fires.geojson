@@ -1121,6 +1121,44 @@
         "NAME_1": "Gomel",
         "locality": "\u017dlobin"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.98612,
+          52.84903
+        ]
+      },
+      "properties": {
+        "frp": 2.49,
+        "acq_date": "2027-01-02",
+        "acq_time": "149",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.99124,
+          52.84992
+        ]
+      },
+      "properties": {
+        "frp": 2.15,
+        "acq_date": "2027-01-02",
+        "acq_time": "149",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
     }
   ]
 }

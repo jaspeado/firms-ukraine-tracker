@@ -2301,6 +2301,84 @@
         "NAME_1": "Gomel",
         "locality": "\u017dlobin"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.99362,
+              52.84153
+            ],
+            [
+              29.99362,
+              52.85653
+            ],
+            [
+              29.97862,
+              52.85653
+            ],
+            [
+              29.97862,
+              52.84153
+            ],
+            [
+              29.99362,
+              52.84153
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.49,
+        "acq_date": "2027-01-02",
+        "acq_time": "149",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.99874,
+              52.84242
+            ],
+            [
+              29.99874,
+              52.85742
+            ],
+            [
+              29.98374,
+              52.85742
+            ],
+            [
+              29.98374,
+              52.84242
+            ],
+            [
+              29.99874,
+              52.84242
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "frp": 2.15,
+        "acq_date": "2027-01-02",
+        "acq_time": "149",
+        "satellite": "N20",
+        "brightness": null,
+        "NAME_1": "Gomel",
+        "locality": "\u017dlobin"
+      }
     }
   ]
 }
